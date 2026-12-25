@@ -1,0 +1,36 @@
+{
+  "targets": [
+    {
+      "name": "Invoice export v3",
+      "primary": "internal:spec/3",
+      "checked": "2026-12-25",
+      "capability": "CSV export",
+      "constraint": "Amount may be blank",
+      "fallback": "Flag uncertain records",
+      "minimum": 2,
+      "maximum": 3,
+      "publishers": 2,
+      "examples": [
+        {
+          "id": "A",
+          "locator": "internal:finance/blank",
+          "publisher": "Finance",
+          "origin": "Invoice export v3",
+          "use": "Unknown amount",
+          "example": "Write a blank field when no amount was supplied.",
+          "check": "No zero inserted"
+        },
+        {
+          "id": "B",
+          "locator": "internal:qa/credit",
+          "publisher": "QA",
+          "origin": "Invoice export v2",
+          "transfer": "Keep negative sign and use new column order",
+          "use": "Credit",
+          "example": "Export a credit of five as -5.00 in the amount column.",
+          "check": "Sign and precision preserved"
+        }
+      ]
+    }
+  ]
+}

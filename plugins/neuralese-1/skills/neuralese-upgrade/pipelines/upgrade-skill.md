@@ -1,5 +1,7 @@
 # Pipeline: Upgrade a skill or plugin
 
+Follow `pipelines/modernize.md` as the overall order. After diagnosis and before rewriting, research the field and specialize the Expert Persona. Apply the expert before drafting and immediately before every response. Embed the expert in each shipped SKILL.md and test it without this plugin.
+
 Produces a standalone, stronger replacement that keeps working **without** Neuralese-1. Seven steps; each has an output. For audit only, stop after step 4.
 
 `<S>` = this skill's folder. `<job>` = a new empty working folder outside any skill or plugin directory.
@@ -64,7 +66,7 @@ Use `references/anti-patterns.md` for what to cut or fix and `references/what-ol
 
 ## 6. Prove it
 0. For each input run `python <S>/scripts/compare.py <job>/original <job>/candidate`. Review removed files, new commands, URLs and hooks against the inventory.
-1. `python <S>/scripts/validate.py <job>/candidate`
+1. `python <S>/scripts/validate.py <job>/candidate --upgraded`
 2. `python <S>/scripts/protect.py check <job>/contract.json <job>/candidate` : every missing item is restored, or approved by the user by name.
 3. `python <S>/scripts/scan.py <job>/candidate`
 4. Behaviour and trigger tests per `references/evaluation.md`. Run only reviewed code, with fake data, in a throwaway folder.

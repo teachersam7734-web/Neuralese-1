@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Image Trinity · Prompt library</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1180px;padding:0 4vw 5rem;background:#f8f6f0;color:#1b2825;font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}nav,header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+nav{padding:1.35rem 0;border-bottom:1px solid #c5c6bb;font-size:.88rem}nav strong{letter-spacing:.13em}nav div{display:flex;gap:1.25rem}
+header{padding:3.4rem 0 2.4rem}header div{flex:1}h1{font:normal clamp(3rem,7vw,5.6rem)/1 Georgia,serif;letter-spacing:-.055em;margin:10px 0 18px}
+p{margin:0}header p{max-width:640px}small,.tag{font:bold .75rem/1.45 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;color:#386251}svg{width:181px;mix-blend-mode:multiply}
+form{display:grid;grid-template-columns:2fr 1fr 1fr auto;align-items:end;gap:12px;padding:1.15rem;background:#e6e9df;border-radius:12px}
+label{font-weight:600;font-size:.83rem}input,select,button{display:block;width:100%;margin-top:5px;height:45px;padding:0 12px;color:inherit;background:#fffefa;border:1px solid #b5baae;border-radius:6px;font:1rem system-ui;min-width:0}button{width:auto;cursor:pointer;background:#184736;color:white;border:0;font-size:.91rem;padding:0 16px}button:hover{background:#275f4c}button:disabled{opacity:.5;cursor:default}
+#status{margin:22px 0 14px;font-size:.9rem}main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article{border:1px solid #d6d5ca;border-radius:12px;background:#fffefa;padding:23px;display:flex;flex-direction:column;gap:16px;overflow-wrap:anywhere}
+article p{font:1.16rem/1.5 Georgia,serif;flex:1}article .row{font-size:.87rem;gap:8px}article .row:last-child{padding-top:14px;border-top:1px solid #e8e6e0}
+article .tag{background:#e7efe7;padding:4px 8px;border-radius:4px}article button{margin:0;height:37px}aside{font-size:.84rem;color:#475551}footer{margin-top:1.7rem}#page{font-size:.9rem}
+@media(max-width:800px){form{grid-template-columns:1fr 1fr}main{grid-template-columns:1fr}svg{width:110px}header{padding:2rem 0}label{min-width:0}}
+@media(max-width:560px){svg{display:none}form{grid-template-columns:1fr}article{padding:17px}nav div{gap:12px}nav{font-size:.8rem}body{padding:0 15px 3rem}}
+</style>
+</head>
+<body>
+<nav><strong>IMAGE TRINITY</strong><div><a href="../">Neuralese World</a><a href="https://github.com/teachersam7734-web/Neuralese-1">Get the skill ↗</a></div></nav>
+<header><div><small>Art direction &nbsp; / &nbsp; Five generators</small><h1>Prompt library</h1>
+<p>Find a visual idea, copy the prompt and check the settings below it. Each draft reworks a linked public example. Earlier versions are labeled. <a href="https://github.com/teachersam7734-web/Neuralese-1/blob/main/plugins/image-trinity/skills/image-trinity/references/library.md">Read the model guides</a>.</p></div>
+<svg viewBox="0 0 180 158" aria-hidden="true"><g style="isolation:isolate"><circle cx="90" cy="54" r="52" fill="#ef9559"/><circle cx="55" cy="103" r="52" fill="#7ab599" style="mix-blend-mode:multiply"/><circle cx="125" cy="103" r="52" fill="#b4abd2" style="mix-blend-mode:multiply"/></g></svg></header>
+<form id="filters">
+<label>Search<input type="search" id="query" placeholder="e.g. coffee, 2.5, GP-129"></label>
+<label>Generator<select id="model"><option value="">All generators</option></select></label>
+<label>Use case<select id="kind"><option value="">All use cases</option></select></label>
+<button type="reset">Reset</button>
+</form>
+<p id="status" role="status">Loading the library…</p>
+<main id="cards"></main>
+<footer><button id="prev" disabled>Previous</button><span id="page"></span><button id="next" disabled>Next</button></footer>
+<template id="card"><article><div class="row"><strong></strong><span class="tag"></span></div><p></p><aside></aside><aside></aside><div class="row"><a>Source example ↗</a><button>Copy prompt</button></div></article></template>
+<script>
+const el=id=>document.getElementById(id)
+let data=[], current=0
+const size=10
+function draw(reset=true){
+  if(reset) current=0
+  const terms=el('query').value.toLowerCase().trim().split(/\s+/)
+  const rows=data.filter(x=>(!el('model').value||el('model').value===x.model)&&
+    (!el('kind').value||el('kind').value===x.kind)&&terms.every(t=>x.search.includes(t)))
+  el('status').textContent=rows.length?rows.length+' of '+data.length+' prompts':'No matches. Try a broader term or reset the filters.'
+  const cards=el('cards')
+  cards.replaceChildren()
+  for (const x of rows.slice(current*size,(current+1)*size)){
+    const item=el('card').content.cloneNode(true),find=s=>item.querySelector(s)
+    find('strong').textContent=x.model
+    find('.tag').textContent=x.id+' · '+x.kind
+    const prompt=find('p')
+    prompt.textContent=x.prompt
+    find('aside').textContent=x.check
+    find('aside + aside').textContent=x.publisher+' · '+x.credit
+    find('a').href=x.source
+    const b=find('button')
+    b.onclick=async()=>{
+      try{await navigator.clipboard.writeText(x.prompt);b.textContent='Copied'}
+      catch{const r=document.createRange();r.selectNodeContents(prompt);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected for copying'}
+      setTimeout(()=>b.textContent='Copy prompt',2200)
+    }
+    cards.append(item)
+  }
+  el('prev').disabled=!current
+  el('next').disabled=(current+1)*size>=rows.length
+  el('page').textContent=rows.length?'Page '+(current+1)+' of '+Math.ceil(rows.length/size):''
+}
+fetch('./catalog.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(rows=>{
+  for(const key of ['model','kind'])for(const v of [...new Set(rows.map(x=>x[key]))].sort())el(key).add(new Option(v,v))
+  data=rows.map(x=>({...x,search:[x.id,x.model,x.kind,x.prompt,x.publisher,x.credit].join(' ').toLowerCase()}))
+  el('filters').oninput=()=>draw()
+  el('filters').onreset=()=>setTimeout(draw,0)
+  el('filters').onsubmit=e=>e.preventDefault()
+  for(const [id,n] of [['prev',-1],['next',1]])el(id).onclick=()=>{current+=n;draw(false);el('filters').scrollIntoView()}
+  draw()
+}).catch(()=>el('status').textContent='The catalog could not be loaded. Open the model guides above for all five collections.')
+</script>
+</body></html>

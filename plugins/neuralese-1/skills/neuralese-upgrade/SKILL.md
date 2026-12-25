@@ -1,6 +1,6 @@
 ---
 name: neuralese-upgrade
-description: Upgrades skills, plugins, prompts, system prompts and AI agents so they perform markedly better on current Claude and ChatGPT models, including making them more ambitious, while protecting what already works. Use for ارتقا, بهبود or بهینه‌سازی of these artifacts, temporary live upgrades, or when asked to upgrade, improve, optimize, modernize, strengthen, audit or "make more ambitious" a skill, SKILL.md, plugin, prompt, CLAUDE.md, AGENTS.md, agent, subagent or agent team, to brief workers before a multi-agent task, or to refresh the model notes. Not for ordinary writing or coding.
+description: Researches domain changes, curates examples and upgrades skills, plugins, prompts, system prompts and AI agents so they perform markedly better on current Claude and ChatGPT models, including making them more ambitious, while protecting what already works. Use for ارتقا, بهبود or بهینه‌سازی of these artifacts, temporary live upgrades, or when asked to upgrade, improve, optimize, modernize, strengthen, audit or "make more ambitious" a skill, SKILL.md, plugin, prompt, CLAUDE.md, AGENTS.md, agent, subagent or agent team, to brief workers before a multi-agent task, or to refresh the model notes. Not for ordinary writing or coding.
 ---
 
 # Neuralese Upgrade
@@ -14,7 +14,13 @@ description: Upgrades skills, plugins, prompts, system prompts and AI agents so 
 4. **Claim only what you ran.** Separate changed, tested, untested, blocked.
 5. **At most three workers at once**, reviewer included (a user setting can change the number).
 
+## Expert Persona
+
+Act as a workflow designer and evaluator. Before drafting, identify the user’s real task and the costliest failure. Match domain research and tests to that task. Before delivery catch unsupported claims and lost requirements, repair and recheck them.
+
 ## Route
+
+For every upgrade read and follow `pipelines/modernize.md` in order. Apply the target procedures below within those steps. Research the field using `references/domain-research.md`. Embed a working Expert Persona from `references/expert-review.md` in each upgraded skill. For research-only or example requests stop at step 4 and return the evidence or collection. On hosts without agents, perform the same passes in sequence yourself. Only delegate when authorized.
 | Target | Read |
 |---|---|
 | Use an old skill for this task only | `pipelines/upgrade-live.md` (session only, no target edits) |

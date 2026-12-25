@@ -13,6 +13,8 @@ The user's original request, the protected contract, the output (and original, u
 5. **Truth:** each claim of "tested", "fixed" or a model fact has evidence; label what does not.
 6. **Usability:** the reader can act on it; no filler.
 
+7. For upgrades check evidence by target, transfers, source diversity and gaps. Verify every skill contains a specialized Expert Persona that guides drafting, fixes defects and rechecks every output. Trace a flawed draft through the actual instructions, including strict modes. Fail a title with no corrective action. Confirm the shared pipeline was followed.
+
 ## Verdict
 `PASS`, or `FAIL` with a numbered list: location, problem, evidence, concrete fix. Fix and recheck. **Two rounds at most**, then deliver with the open items listed. "Perfect" is not a verdict; an unrun check is "not run".
 

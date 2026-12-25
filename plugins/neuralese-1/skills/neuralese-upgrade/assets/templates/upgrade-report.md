@@ -31,3 +31,7 @@ Hosts, models, prerequisites.
 
 ## Install and roll back
 Original kept at <path>, hashes in inventory.json.
+
+## Modernization evidence
+
+Record the twelve steps, findings with dates and source links by target, example counts and transfers, embedded expert location, seeded defect and correction, optimization measurement and unresolved issues.

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Validate a skill folder: frontmatter, size, links, JSON, Python syntax, code fences and, if present, router and model registry.
-Usage: validate.py SKILLDIR [--any-name]   Exit: 0 pass, 1 errors."""
+Usage: validate.py SKILLDIR [--any-name] [--upgraded]   Exit: 0 pass, 1 errors."""
 from paths import files
 import argparse, json, re, subprocess, sys
 from pathlib import Path
@@ -17,7 +17,7 @@ def frontmatter(text):
             data[key] = (data[key].lstrip('>|') + ' ' + line.strip()).strip()
     return data, text[m.end():]
 
-def plugin(d):
+def plugin(d, upgraded):
     bad = 0
     for m in ('.claude-plugin/plugin.json', 'plugin.json'):
         if (d / m).is_file():
@@ -32,13 +32,14 @@ def plugin(d):
     skills = sorted(x.parent for x in (d / 'skills').glob('*/SKILL.md'))
     for sk in skills:
         print(f'-- skill {sk.name}')
-        bad += subprocess.run([sys.executable, '-B', __file__, str(sk)]).returncode != 0
+        bad += subprocess.run([sys.executable, '-B', __file__, str(sk)] + (['--upgraded'] if upgraded else [])).returncode != 0
     if not skills and not list((d / 'agents').glob('*.md')): print('ERROR plugin has no skills or agents'); bad += 1
     print('PLUGIN PASS' if not bad else f'PLUGIN FAIL ({bad})')
     return 1 if bad else 0
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('dir'); ap.add_argument('--any-name', action='store_true')
+    ap.add_argument('--upgraded', action='store_true', help='require an embedded Expert Persona section')
     a = ap.parse_args()
     try:
         list(files(a.dir))
@@ -49,12 +50,19 @@ def main():
     errors, warnings = [], []
     main_file = d / 'SKILL.md'
     if not main_file.is_file() and any((d / m).is_file() for m in ('.claude-plugin/plugin.json', 'plugin.json')):
-        return plugin(d)
+        return plugin(d, a.upgraded)
     if not main_file.is_file():
         print('ERROR no SKILL.md'); return 1
     text = main_file.read_text(encoding='utf-8')
     fm, body = frontmatter(text)
     if fm is None: errors.append('SKILL.md has no frontmatter'); fm = {}
+    if a.upgraded:
+        # A structure check only. Review the actual drafting decisions and repairs separately.
+        prose = re.sub(r'^\x60{3}.*?^\x60{3}[^\n]*', '', body, flags=re.M | re.S)
+        marker = re.search(r'^(?:#{1,6} +Expert Persona|<!-- expert-persona -->)[ \t]*$', prose, re.M | re.I)
+        section = re.split(r'^#{1,6} ', prose[marker.end():], maxsplit=1, flags=re.M)[0] if marker else ''
+        if not section.strip():
+            errors.append('missing or empty Expert Persona in upgraded skill')
     name, desc = fm.get('name', ''), fm.get('description', '')
     if not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*', name) or len(name) > 64: errors.append(f'bad name: {name!r}')
     elif name != d.name and not a.any_name: warnings.append(f'name {name!r} differs from folder {d.name!r}')

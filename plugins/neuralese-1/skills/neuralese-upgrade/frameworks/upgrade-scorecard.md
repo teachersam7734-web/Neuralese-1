@@ -6,7 +6,7 @@ The bar for every upgrade: **the result is so clearly better that the old versio
 
 | Level | Use when | What happens |
 |---|---|---|
-| Polish | quick use, low stakes, "just tidy it" | fix defects, stale facts and triggers; one check |
+| Polish | quick use, low stakes, "just tidy it" | fix defects, verify currency, embed expert and run a compact review |
 | Full (default) | any "upgrade", "improve", "optimize" | every dimension below, ambition pass, tests, fresh review |
 | Max | "all out", "make it the best possible", flagship items | Full, plus 2 or 3 genuinely different candidates, blind comparison on the same cases, a red-team pass, and a second round on the winner |
 
@@ -29,4 +29,4 @@ State the level you chose. Max costs several times more; say so before starting 
 | 11 | Recovery | errors, missing inputs and interruption handled |
 | 12 | Output contract | shape of the result is defined and consumers still work |
 
-Score before editing and after. Mark a dimension n/a rather than padding it. A score is a map of work, not proof: a Full or Max upgrade also shows a behaviour comparison (`references/evaluation.md`). Never claim improvement from the score alone, and never lower dimension 6 to raise another.
+A missing expert, bypassed correction or unreported evidence gap fails review at every level. Score before editing and after. Mark a dimension n/a rather than padding it. A score is a map of work, not proof: a Full or Max upgrade also shows a behaviour comparison (`references/evaluation.md`). Never claim improvement from the score alone, and never lower dimension 6 to raise another.

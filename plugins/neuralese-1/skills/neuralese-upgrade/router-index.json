@@ -229,6 +229,36 @@
       "path": "pipelines/upgrade-live.md",
       "says": "Session-only upgrade",
       "when": "Applying an old skill once"
+    },
+    {
+      "path": "pipelines/modernize.md",
+      "says": "Twelve ordered stages for all targets",
+      "when": "Every upgrade"
+    },
+    {
+      "path": "references/domain-research.md",
+      "says": "Field research, migrations and example selection",
+      "when": "Before drafting"
+    },
+    {
+      "path": "references/expert-review.md",
+      "says": "Embedded expert controls and fault tests",
+      "when": "Every upgrade"
+    },
+    {
+      "path": "assets/templates/expert-persona.md",
+      "says": "Adaptable practitioner instruction",
+      "when": "During specialization"
+    },
+    {
+      "path": "assets/templates/evidence.json",
+      "says": "Fictional invoice evidence fixture",
+      "when": "Building a ledger"
+    },
+    {
+      "path": "scripts/check_evidence.py",
+      "says": "Check coverage, provenance fields and duplicate entries",
+      "when": "Before reporting a collection"
     }
   ]
 }

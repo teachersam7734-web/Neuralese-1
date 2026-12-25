@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "neuralese-1",
-  "version": "2.0.0",
-  "description": "Upgrade skills, prompts and agents with protected requirements, file comparisons and repeatable tests. Includes Build and Playbooks."
+  "version": "2.1.0",
+  "description": "Upgrade skills, prompts and agents in twelve stages with domain research, expert review, protected requirements and repeatable tests. Includes Build and Playbooks."
 }

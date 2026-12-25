@@ -1,5 +1,7 @@
 # Pipeline: live upgrade (use an old skill, prompt or agent upgraded, without editing it)
 
+Follow `pipelines/modernize.md` as the overall order. After diagnosis and before rewriting, research the field and specialize the Expert Persona. Apply the expert before drafting and immediately before every response. Keep these additions in the session overlay only.
+
 Use when an old artifact is named together with a task. Output: a short note, then the task done at the upgraded standard.
 
 **Limit to state first:** a live upgrade cannot undo what already happened. If the old skill was activated earlier, its hooks or load-time commands may have run. For an untrusted skill, ask the user to disable it and attach the files.

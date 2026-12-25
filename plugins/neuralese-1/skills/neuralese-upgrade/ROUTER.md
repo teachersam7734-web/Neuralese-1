@@ -7,7 +7,7 @@ Every file in this skill: what it holds, when it applies, and the order. Generat
 - File table
 
 ## Order of an upgrade
-Pipeline for the target → lenses and catalogues while diagnosing → ambition and glossary while rewriting → the current model profile → evaluation → final review.
+pipelines/modernize.md → target checks within each stage → domain research → embedded expert → improve → modernize → expand → optimize → test → review → deliver.
 
 ## File table
 | File | What it says | Load when |
@@ -58,3 +58,9 @@ Pipeline for the target → lenses and catalogues while diagnosing → ambition 
 | `frameworks/upgrade-scorecard.md` | Score and select depth | Before and after the rewrite |
 | `references/protected-contracts.md` | Protect requirements | Building a contract |
 | `pipelines/upgrade-live.md` | Session-only upgrade | Applying an old skill once |
+| `pipelines/modernize.md` | Twelve ordered stages for all targets | Every upgrade |
+| `references/domain-research.md` | Field research, migrations and example selection | Before drafting |
+| `references/expert-review.md` | Embedded expert controls and fault tests | Every upgrade |
+| `assets/templates/expert-persona.md` | Adaptable practitioner instruction | During specialization |
+| `assets/templates/evidence.json` | Fictional invoice evidence fixture | Building a ledger |
+| `scripts/check_evidence.py` | Check coverage, provenance fields and duplicate entries | Before reporting a collection |

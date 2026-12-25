@@ -1,5 +1,7 @@
 # Pipeline: Upgrade agents and agent teams
 
+Follow `pipelines/modernize.md` as the overall order. After diagnosis and before rewriting, research the field and specialize the Expert Persona. Apply the expert before drafting and immediately before every response. Include it in each definition or brief without adding tools.
+
 Covers agent definition files (`agents/*.md`, plugin or project), system prompts of deployed agents, and the briefs an orchestrator writes at run time.
 
 ## A. Definition files

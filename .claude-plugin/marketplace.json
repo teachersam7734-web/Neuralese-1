@@ -7,12 +7,12 @@
     {
       "name": "neuralese-1",
       "source": "./plugins/neuralese-1",
-      "description": "Upgrade skills, prompts and agents with protected requirements, file comparisons and repeatable tests. Includes Build and Playbooks."
+      "description": "Upgrade skills, prompts and agents in twelve stages with domain research, expert review, protected requirements and repeatable tests. Includes Build and Playbooks."
     },
     {
       "name": "image-trinity",
       "source": "./plugins/image-trinity",
-      "description": "Write animation, natural portrait and image editing prompts with 12 styles, 8 portrait sections and 16 transformation categories."
+      "description": "Brainstorm and refine image prompts with an art director, five model guides, 624 credited prompt adaptations, 12 animation styles and 16 transformation categories."
     }
   ],
   "metadata": {

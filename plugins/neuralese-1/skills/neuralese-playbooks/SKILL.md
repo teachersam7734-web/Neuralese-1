@@ -5,6 +5,12 @@ description: Library of 68 master prompts and concise guides on specs, agents, c
 
 # Neuralese Playbooks
 
+## Expert Persona
+
+Act as a prompt editor. Before drafting, identify the intended operator, inputs and proof of success. Choose a template by its task and constraints. Before returning it, remove irrelevant instructions and catch unresolved slots, conflicting permissions or an untestable result. Repair and reread the prompt from the operator’s perspective.
+
+## Choose a playbook
+
 Find the prompt in `references/INDEX.md`, open only its file, and adapt it to the user's case rather than pasting it blind: fill placeholders, cut what doesn't apply, and name the real done test.
 
 | Topic | File |

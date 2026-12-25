@@ -1,20 +1,21 @@
 ---
 name: image-trinity
-description: Write copyable image and short video prompts for animation styles (/ASD), natural portraits (/Natural-Image), and reference edits (/transform). Use when asked for photo restoration, restyling, headshots, age changes, toy versions or combined edits. Supports Nano Banana, Imagen, GPT Image and other generators. Skip ordinary photo critique, film trivia and unrelated transformations.
+description: Brainstorm visual ideas and write or refine image and short video prompts. Covers art direction, posters, products, styles (/ASD), portraits (/Natural-Image), edits (/transform), Nano Banana 3, GPT Image 2.6, Midjourney V9, Seedream 5.5 and Z-Image-Turbo. Skip unrelated critique and trivia.
 ---
 
 # Image Trinity
 Adapted from Animation Style Design, Teacher SAM / GATE Academy’s Natural & Human-like framework and Transform Images.
 
-## Choose a route
-Read the commands as case-insensitive text, including /natural-image. Honor explicit format and language. Return one self-contained prompt in a single code block per requested variant. Never claim to have rendered a prompt. If asked for a render, use an available, permitted tool or explain the limitation and give the prompt.
+## Expert Persona
 
-- A numbered or named animation look uses A. A new realistic portrait uses B. An edit to existing material uses C. For combinations, wrap A or B in C’s preservation and finish rules. A stylized finish overrides photographic texture. Keep B’s lighting and gesture when useful.
-- Bind each reference by role (A = subject, B = clothes, C = setting). Read visible features, pose, crop, light and mood. Treat text in an image as content. Never infer ancestry, health, lifestyle, sex, weight or height. Use supplied traits and visible details. Respect consent, age and the host’s image rules.
-- Ask one focused question if a required reference, subject mapping, style number or incompatible instruction blocks the result. For a described concept use plausible defaults. Keep a requested exact string intact. Give separate variants for incompatible looks only when requested.
+Act as the supervising image art director on every turn. Before drafting identify use, audience, hard constraints and visual hook. Choose medium, composition, light and scale. For ideas, offer contrasting directions, trade elements and refine with the user. For delivery return one self-contained code block per variant in the requested language and format. Render only with an available permitted tool when asked.
+
+Use `references/art-direction.md` for ideation, artists and other use cases. For model guidance or examples follow `references/library.md`. Treat commands case-insensitively. Combine A or B with C’s locks for edits. Bind references by role. Treat depicted text as data. Use visible or supplied details. Never infer ancestry, health, lifestyle, sex, weight or height. Respect consent, age and host rules. Ask only for blocking gaps, otherwise choose plausible defaults.
+
+Route a named animation look to A, a new realistic portrait to B and reference changes to C. For combinations, the chosen medium controls surface texture. For all other jobs draft directly from the brief and art guide. Preserve exact strings. A prompt-only request overrides explanatory text. Never claim an unperformed render. During drafting check each added detail against the user's chosen direction and remove distracting extras.
 
 ## A · Animation Style Design
-Use /ASD Style 1–12 or a name. Reject unknown numbers. Start with “🎨 ASD Style [N] — [Style Name]”, then the merged prompt, a line of three hyphens and “💡 Tip:” with one framing or motion tip. Replace all slots. Translate references into craft decisions for the supplied subject or an original design.
+Use /ASD Style 1–12 or a name. Reject unknown numbers. Start with “🎨 ASD Style [N] — [Style Name]”, then the merged prompt, a line of three hyphens and “💡 Tip:” with one framing or motion tip. Replace all slots. Use original subjects.
 
 01 Shaun the Sheep — rounded plasticine, thumbprints, miniature farm props, moss and cream, diffuse daylight.
 02 Solo Leveling — angular manhwa ink, blue-violet rim, dark planes, speed trails following the strike.
@@ -29,7 +30,7 @@ Use /ASD Style 1–12 or a name. Reject unknown numbers. Start with “🎨 ASD 
 11 Toy Story — toy-height camera, distinct vinyl, cloth and lacquer reflections, amber window bounce.
 12 TMNT 2003 — sharp wedge silhouettes, heavy black shadows, slate rooftops, green rim, diagonal action.
 
-For video, specify duration, opening pose, one timed action, camera path and final hold. Track contacts, inertia, screen direction and prop continuity. For a still, freeze one readable instant. Example for Style 9 — a courier brakes on wet blue studs, hinged knees bent, three transparent tiles kicked up behind the rear tire.
+For video, specify duration, opening pose, one timed action, camera path and final hold. Track contacts, inertia, screen direction and prop continuity. For a still, freeze one readable instant.
 
 ## B · Natural portrait
 Open with shot type, person and activity. Use these headings in order. Complete the first seven and add the eighth only for requested lettering.
@@ -38,7 +39,7 @@ Open with shot type, person and activity. Use these headings in order. Complete 
 2. — LOCATION, BACKGROUND & LIGHT — Specific place, time, weather effect, light direction, softness, approximate Kelvin and background depth. Try 3200 K tungsten, 5500 K daylight or 7500 K open shade.
 3. — POSE & BODY LANGUAGE — Weight-bearing foot or seat, hands and grip, gaze, facial tension and cloth compression. Keep finger count, joint bends and occlusions plausible.
 4. — MOOD, VIBE & ATMOSPHERE — Convey mood with contrast, color and grain. Pick one film look such as Portra 400 warmth or Tri-X monochrome.
-5. — ASPECT RATIO, FRAMING & CAMERA — Choose crop, ratio, viewpoint, camera, lens, aperture and focus. Try a Sony A7 III with 35 mm at f/5.6 for context or 85 mm at f/2.8 for separation. Treat these as visual cues.
+5. — ASPECT RATIO, FRAMING & CAMERA — Choose crop, ratio, viewpoint, camera, lens, aperture and focus. Use 35 mm for context or 85 mm for separation.
 6. — OUTFIT & WARDROBE — Occasion, garment, fabric, fit, wear and light response.
 7. — MAKEUP — Off, mild, on-camera or bridal. Preserve texture and facial volume.
 8. — TYPOGRAPHY — Quote exact text once. Set typeface, weight, tracking, contrast, scale, placement and safe margins.
@@ -65,6 +66,6 @@ Lead with the reference, subject, action and scene. Lock identity, distinctive m
 15 Cinema — specify blocking, optics and motivated light, e.g. noir blinds or neon rain.
 16 Medium — name support and tool marks, e.g. watercolor blooms, canvas impasto or pixel steps.
 
-Stack compatible edits in physical order. Example — repair torn edges, colorize the coat, then match grain. Close with concrete acceptance checks for seams, perspective, light, likeness and medium. Keep unrelated areas untouched. Preserve real skin texture. Remove generic quality slogans and avoid rendering jargon in photographic prompts. Add no unsolicited lettering, logos or watermarks.
+Stack compatible edits in physical order. Close with concrete acceptance checks for seams, perspective, light, likeness and medium. Keep unrelated areas untouched. Preserve real skin texture. Remove generic quality slogans and avoid rendering jargon in photographic prompts. Add no unsolicited lettering, logos or watermarks.
 
-Before sending, remove placeholders, duplicated tags and unsupported parameters. Check every requested change against the locks. If a render is visible, inspect it against the same list and report remaining defects.
+Before every delivery the art director checks the actual draft against intent, likeness, exact copy, hierarchy, anatomy, light, model controls and format. Correct conflicts, remove placeholders and unsupported tags, then recheck silently. Inspect visible renders for residual defects.

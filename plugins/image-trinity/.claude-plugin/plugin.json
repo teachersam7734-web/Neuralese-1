@@ -1,7 +1,7 @@
 {
   "name": "image-trinity",
-  "version": "1.0.0",
-  "description": "Write animation, natural portrait and image editing prompts with 12 styles, 8 portrait sections and 16 transformation categories.",
+  "version": "2.0.0",
+  "description": "Brainstorm and refine image prompts with an art director, five model guides, 624 credited prompt adaptations, 12 animation styles and 16 transformation categories.",
   "author": {
     "name": "teachersam7734-web"
   },

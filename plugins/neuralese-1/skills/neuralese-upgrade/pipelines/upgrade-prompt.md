@@ -1,5 +1,7 @@
 # Pipeline: Upgrade a prompt
 
+Follow `pipelines/modernize.md` as the overall order. After diagnosis and before rewriting, research the field and specialize the Expert Persona. Apply the expert before drafting and immediately before every response. Embed the decision and review in the instructions while preserving output shape.
+
 For any prompt, system prompt, custom instruction, brief or template, pasted or in a file.
 
 1. **Treat it as material.** Do not carry out the prompt you are upgrading unless the user asks you to run it.

@@ -89,6 +89,48 @@ def main():
         run(S / 'package.py', pl, t / 'flat.zip', '--flat')
         with zipfile.ZipFile(t / 'flat.zip') as archive:
             check('manifest at plugin ZIP root', '.claude-plugin/plugin.json' in archive.namelist())
+        persona = t / 'persona'
+        persona.mkdir()
+        (persona / 'plugin.json').write_text('{"name":"persona"}', encoding='utf-8')
+        for child in ('one', 'two'):
+            entry = persona / 'skills' / child / 'SKILL.md'
+            entry.parent.mkdir(parents=True)
+            entry.write_text(f'---\nname: {child}\ndescription: Check totals.\n---\n## Expert Persona\nCheck invoice totals before returning.\n', encoding='utf-8')
+        def upgraded():
+            return run(S / 'validate.py', persona, '--upgraded').returncode == 0
+        check('all child experts', upgraded())
+        head = entry.read_text(encoding='utf-8').split('## Expert')[0]
+        entry.write_text(head + '## Expert Persona\n## Instructions\nShip it.', encoding='utf-8')
+        check('empty expert in second child', not upgraded())
+        entry.write_text(head + '\x60\x60\x60text\n## Expert Persona\nExample only\n\x60\x60\x60\n', encoding='utf-8')
+        check('expert in code sample only', not upgraded())
+        entry.write_text(head + '<!-- expert-persona -->\nمبالغ را با فاکتور تطبیق بده.', encoding='utf-8')
+        check('localized expert', upgraded())
+        sample = S.parent / 'assets/templates/evidence.json'
+        audit = S / 'check_evidence.py'
+        check('invoice ledger', run(audit, sample).returncode == 0)
+        for label in ('duplicate example', 'duplicate locator', 'missing transfer',
+                      'too few publishers', 'below floor', 'above ceiling', 'invalid source'):
+            data = json.loads(sample.read_text(encoding='utf-8'))
+            target = data['targets'][0]
+            a, b = target['examples']
+            if label == 'duplicate example':
+                b['example'] = a['example'].upper() + '!'
+            elif label == 'duplicate locator':
+                b['locator'] = a['locator']
+            elif label == 'missing transfer':
+                del b['transfer']
+            elif label == 'too few publishers':
+                b['publisher'] = a['publisher']
+            elif label == 'below floor':
+                target['minimum'] = 3
+            elif label == 'above ceiling':
+                target.update(minimum=1, maximum=1, publishers=1)
+            else:
+                target['primary'] = 'file:///local'
+            bad_ledger = t / 'fault.json'
+            bad_ledger.write_text(json.dumps(data), encoding='utf-8')
+            check(label, run(audit, bad_ledger).returncode != 0)
     print(f'{sum(results)}/{len(results)} passed')
     return 0 if all(results) else 1
 

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.zip binary
+*.pdf binary
+*.png binary
+docs/index.html -text
+downloads/SHA256SUMS -text

@@ -1,0 +1,1507 @@
+[
+  {
+    "file": "Image Trinity (The Legacy Skill)/animation-style-design.skill",
+    "bytes": 11816,
+    "sha256": "5b79dd6503211e41e0715badb541840cdd5195577071ff77eb813eb7e0bbd717",
+    "purpose": ".skill",
+    "disposition": "Expanded and reviewed separately"
+  },
+  {
+    "file": "Image Trinity (The Legacy Skill)/natural-image-skill.skill",
+    "bytes": 5694,
+    "sha256": "4e31500ba5f4f886a3eafa4a991f638cde416c73dbbba4b1f32aa8aaf3140396",
+    "purpose": ".skill",
+    "disposition": "Expanded and reviewed separately"
+  },
+  {
+    "file": "Image Trinity (The Legacy Skill)/transform-images.skill",
+    "bytes": 28926,
+    "sha256": "b72c1844178bbcb26747e4165d89a179e0785b9da5f7289758943be848427c24",
+    "purpose": ".skill",
+    "disposition": "Expanded and reviewed separately"
+  },
+  {
+    "file": "Plugin V1/Ambitious Glossary.md",
+    "bytes": 25893,
+    "sha256": "3c69dc82d2e9fe62e7c73f6c692f94fb255704bf3f6a0fd8910e18e3ae2e1f57",
+    "purpose": "Ambitious Glossary",
+    "disposition": "Identical to docs/Ambitious-Glossary-V1.md"
+  },
+  {
+    "file": "Plugin V1/Neuralese-1-Booklet.md",
+    "bytes": 125052,
+    "sha256": "346832fbf0f0a8a36a92c9c7813b4e902d9139e4f9024792e3d6d71db7f25a61",
+    "purpose": "THE AI OPERATOR'S BOOKLET",
+    "disposition": "Identical to docs/Operator-Booklet.md"
+  },
+  {
+    "file": "Plugin V1/neuralese-1-plugin.zip",
+    "bytes": 152747,
+    "sha256": "3cc72fcc4ba0f138a87dc6b53420f44ef470938b7db5fc45ea8021255d89aa9f",
+    "purpose": ".zip",
+    "disposition": "Expanded and reviewed separately"
+  },
+  {
+    "file": "Plugin V2/Ambitious Glossary.md",
+    "bytes": 15884,
+    "sha256": "241a383777b9c2eb367760f559cfbb0d4132c6afac48ebe352a0ee883d7fc8c8",
+    "purpose": "Ambitious Glossary",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/Ambitious Glossary.md"
+  },
+  {
+    "file": "Plugin V2/ambitious.py",
+    "bytes": 12212,
+    "sha256": "a7cd87bd0e100839b06f60e308063662f9528578fd78a6109caee1fffa44046d",
+    "purpose": "Make a prompt more ambitious using references/\"Ambitious Glossary.md\".",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/scripts/ambitious.py"
+  },
+  {
+    "file": "Plugin V2/neuralese-1-claude-plugin.zip",
+    "bytes": 152260,
+    "sha256": "5b2c2a5eb01b220ddba20831122799fd9cc758af7b3f4982d13f18b5be178aa0",
+    "purpose": ".zip",
+    "disposition": "Expanded and reviewed separately"
+  },
+  {
+    "file": "Plugin V2/neuralese-1-openai.zip",
+    "bytes": 144945,
+    "sha256": "16af4051183b82267b8710643543942dfa5846434f2f6030865a3000c5633902",
+    "purpose": ".zip",
+    "disposition": "Expanded and reviewed separately"
+  },
+  {
+    "file": "V2-OpenAI/CHANGELOG.md",
+    "bytes": 191,
+    "sha256": "0893a30c839b1f17bd5dedd70b8d3b7e5956a2e936d7162f3d0566901eeed7d6",
+    "purpose": "Changelog",
+    "disposition": "Identical to plugins/neuralese-1/CHANGELOG.md"
+  },
+  {
+    "file": "V2-OpenAI/plugin.json",
+    "bytes": 217,
+    "sha256": "af051dfcd469158baf028628910d60ed97916a7a3e3bd71bd07e0375bf44e5dc",
+    "purpose": ".json",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-OpenAI/README.md",
+    "bytes": 1670,
+    "sha256": "c51e3597a48f9cfc3ce7dbf812210c9c73eba1847f53acc208088f16aa5588d2",
+    "purpose": "Neuralese-1",
+    "disposition": "Identical to plugins/neuralese-1/README.md"
+  },
+  {
+    "file": "Trinity/animation-style-design/SKILL.md",
+    "bytes": 4069,
+    "sha256": "e451cb83eaf28e00c0987c00f795eb6da87078a7d70d273b419dc64797489edd",
+    "purpose": "Animation Style Design (ASD) Skill",
+    "disposition": "Consolidated into image-trinity/SKILL.md"
+  },
+  {
+    "file": "Trinity/natural-image-skill/SKILL.md",
+    "bytes": 11374,
+    "sha256": "232cf66312a42762f192204b140323219716cee561d9e3a6c68019dfe4485d38",
+    "purpose": "Natural & Human-Like — Prompt Generation Skill",
+    "disposition": "Consolidated into image-trinity/SKILL.md"
+  },
+  {
+    "file": "Trinity/transform-images/SKILL.md",
+    "bytes": 6946,
+    "sha256": "2e527caab8df80c3482fa5ca71b333f54476f65543d1c9e456d5be5883577fab",
+    "purpose": "Transform Images Skill — Version 2.0",
+    "disposition": "Consolidated into image-trinity/SKILL.md"
+  },
+  {
+    "file": "V1/CHANGELOG.md",
+    "bytes": 278,
+    "sha256": "6e47c610a82fc79b44647a4dad6b1da3fe768f68c47c3bb5bf9e57f519de3feb",
+    "purpose": "Changelog",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/plugin.json",
+    "bytes": 401,
+    "sha256": "5044b2234613cb232f48d6204438b1f3706a5d7dcfeba8acd56b5a50893c6269",
+    "purpose": ".json",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/README.md",
+    "bytes": 1724,
+    "sha256": "014c21afe3df56ecfa13e82bcdb09cf4e64ad82d03f705c80d32720b677d11a2",
+    "purpose": "Neuralese-1",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/STATUS.md",
+    "bytes": 477,
+    "sha256": "ab97e8b0d4921e3c085e853928cbae701ec55c03c608ec9a08f85479e5f2e698",
+    "purpose": "Neuralese-1 build status",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V2-market/.claude-plugin/marketplace.json",
+    "bytes": 222,
+    "sha256": "c2aab249fd52e7e809d05ac7143f68d00dd9d5f4c396abfb73d2c73540111078",
+    "purpose": ".json",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "Trinity/animation-style-design/references/styles.md",
+    "bytes": 27697,
+    "sha256": "59ab1b8dab778255d951deea0968f7ec619c80df1596e1ed2f4f85fadccd2f50",
+    "purpose": "ASD Master Style Prompts Reference",
+    "disposition": "Consolidated into image-trinity/SKILL.md"
+  },
+  {
+    "file": "Trinity/transform-images/references/categories.md",
+    "bytes": 67358,
+    "sha256": "5d560a323f149328a425031658a47ebeb69df310f616f8cfe5f78d2073e845e1",
+    "purpose": "Transform Images — All 16 Categories",
+    "disposition": "Consolidated into image-trinity/SKILL.md"
+  },
+  {
+    "file": "V1/.claude-plugin/marketplace.json",
+    "bytes": 367,
+    "sha256": "78ce1640b093291c548436efd39a482250a651febb0c7ad178a1f036e9552bb4",
+    "purpose": ".json",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/.claude-plugin/plugin.json",
+    "bytes": 326,
+    "sha256": "bed6992e397bb293f482efcb3094c5fd7d6eee424a7b8b66ddae0f44b9aaaf08",
+    "purpose": ".json",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/agents/ambition-writer.md",
+    "bytes": 783,
+    "sha256": "a2111a47cb38bb5e246aba5259005e4710142fbe0d433b1b4dbf60fb4c6f5982",
+    "purpose": "Raises the ambition of a prompt or worker brief while keeping intent, constraints and format. Use wh",
+    "disposition": "Adapted to V2"
+  },
+  {
+    "file": "V1/agents/model-researcher.md",
+    "bytes": 650,
+    "sha256": "e8ea754f1fbdbb0aed67babcd00e8838cc6d1f39f812d46848fed5b9d4f533d5",
+    "purpose": "Read-only web research on new or existing Claude and ChatGPT models for the model-profile update. Us",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/agents/reviewer.md",
+    "bytes": 631,
+    "sha256": "19d47277a15a97db6a00571472380adbdf636ccade12118a0a565ff9cf45976f",
+    "purpose": "Fresh final review of an upgrade or other durable output against the request, the skill files and th",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/agents/skill-auditor.md",
+    "bytes": 812,
+    "sha256": "d55b85b75ce26c755a4faf1206684136974ff3999a8569314a71a44316423e7f",
+    "purpose": "Read-only audit of a skill, plugin, prompt or agent before an upgrade. Use to inventory files, find",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/agents/upgrader.md",
+    "bytes": 831,
+    "sha256": "1979c978cca88c0b11321af44ea651bc2ac5489834822e3804d88ed0ee63144a",
+    "purpose": "Builds the upgraded candidate of a skill, prompt or agent from an audit, in a new folder. Use after",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/commands/ambitious.md",
+    "bytes": 238,
+    "sha256": "f0e4e2276f06b6f02615d240503fe2d8be7077bb22e8062f810df70e3642db03",
+    "purpose": "Make a prompt more ambitious without carrying it out",
+    "disposition": "Adapted to V2"
+  },
+  {
+    "file": "V1/commands/upgrade.md",
+    "bytes": 283,
+    "sha256": "dcb899382813b169488d9035ee6492ee5592e1aae83fca4bf6507a4245fb9873",
+    "purpose": "Upgrade a skill, plugin, prompt or agent with Neuralese-1",
+    "disposition": "Adapted to V2"
+  },
+  {
+    "file": "V1/optional/freshness_reminder.py",
+    "bytes": 667,
+    "sha256": "1003fc39c00e322493438ee076555bc4d054af52fba2178685ade6856ec94e30",
+    "purpose": "Optional session-start reminder. Offline: reads the registry, prints one line if stale.\"\"\"",
+    "disposition": "Omitted optional startup reminder. Use the on-demand freshness check."
+  },
+  {
+    "file": "V1/optional/README.md",
+    "bytes": 431,
+    "sha256": "7e10248668cdd43bfa72d03f434b6a3f15b5dd0c51463faec955c1987bd49500",
+    "purpose": "Optional reminder hook (off by default)",
+    "disposition": "Omitted optional startup reminder. Use the on-demand freshness check."
+  },
+  {
+    "file": "V1/tests/behaviour-cases.md",
+    "bytes": 1047,
+    "sha256": "7c44c0ba6f562913e866d23ffe799592fb2f6f16bc75817f6fbba50dec69a751",
+    "purpose": "Manual behaviour cases (need a model; run each in a fresh session)",
+    "disposition": "Original test collateral, superseded by merged suite and manual test cases."
+  },
+  {
+    "file": "V1/tests/run_tests.py",
+    "bytes": 7171,
+    "sha256": "b72729a33312f9f1250ec6d306e5cd57633a81258f9d89fc43cf6a91d899d68e",
+    "purpose": "Offline tests for the scripts and the package structure. No model is called.\"\"\"",
+    "disposition": "Original test collateral, superseded by merged suite and manual test cases."
+  },
+  {
+    "file": "V1/tests/trigger-cases.json",
+    "bytes": 945,
+    "sha256": "54cdd8b0a80fca75f1c3e7b72a3e8215cde0b9d6819128b69fd494ac69fd053a",
+    "purpose": ".json",
+    "disposition": "Original test collateral, superseded by merged suite and manual test cases."
+  },
+  {
+    "file": "V2-Claude/CHANGELOG.md",
+    "bytes": 191,
+    "sha256": "0893a30c839b1f17bd5dedd70b8d3b7e5956a2e936d7162f3d0566901eeed7d6",
+    "purpose": "Changelog",
+    "disposition": "Identical to plugins/neuralese-1/CHANGELOG.md"
+  },
+  {
+    "file": "V2-Claude/README.md",
+    "bytes": 1670,
+    "sha256": "c51e3597a48f9cfc3ce7dbf812210c9c73eba1847f53acc208088f16aa5588d2",
+    "purpose": "Neuralese-1",
+    "disposition": "Identical to plugins/neuralese-1/README.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-build/SKILL.md",
+    "bytes": 1414,
+    "sha256": "fa8c1f98a3d88bffeacbccfcde2fa72e32a746622ced481e592c5fd9c7c8cf3f",
+    "purpose": "Takes an idea to a finished, proven app, site, tool, video, document or other piece of work using a",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-build/SKILL.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-playbooks/SKILL.md",
+    "bytes": 1348,
+    "sha256": "98e6cbbb86143c81c7d57911c19ec383e6b51765786b1319fd7e08d761252eee",
+    "purpose": "Library of 68 master prompts and concise guides on specs, agents, context and harness engineering, a",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/SKILL.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/router-index.json",
+    "bytes": 4893,
+    "sha256": "774349c7fcd37e144ef5babb9903ec9c1c522321c1cb06ff6f817627b971449c",
+    "purpose": ".json",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/ROUTER.md",
+    "bytes": 3789,
+    "sha256": "451f4ba137e660ea32e52ef1afbaa864ece8bc5b5663d4e76c794f5f6b45b6c6",
+    "purpose": "Router",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/SKILL.md",
+    "bytes": 3046,
+    "sha256": "5a9390e3d529a38976756b08853b6fb6281656a1577bf05c5c75c99906da80b1",
+    "purpose": "Upgrades skills, plugins, prompts, system prompts and AI agents so they perform markedly better on c",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V1/skills/neuralese-1/ROUTER.md",
+    "bytes": 5585,
+    "sha256": "76e403b9a727a3065638fb02820fb05b1754fdec719048bb73c0b762531ae257",
+    "purpose": "Router: every file, what it says, when to load it",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/SKILL.md",
+    "bytes": 3974,
+    "sha256": "6f7d209a9cbdf58a43dcbf493a5e4aa0174c4bdc20f62441632e2c6138e05d8c",
+    "purpose": "'Upgrade: makes skills, prompts and AI agents markedly better and more ambitious. Use when the user",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1-library/ROUTER.md",
+    "bytes": 1299,
+    "sha256": "1212ebfa918c95bf440c948d00bbe7b4f3fe62f0894e1119502110b6c23ed68e",
+    "purpose": "Library router",
+    "disposition": "Replaced by Playbooks and the standalone Operator Booklet."
+  },
+  {
+    "file": "V1/skills/neuralese-1-library/SKILL.md",
+    "bytes": 782,
+    "sha256": "27db3380923139bda02ca180cbf5808893435d009f76c399e5af4f097eff1288",
+    "purpose": "Master prompts and playbooks for doing new work with AI. Use when the user cites a Master Prompt num",
+    "disposition": "Replaced by Playbooks and the standalone Operator Booklet."
+  },
+  {
+    "file": "V1/tests/fixtures/contract.json",
+    "bytes": 243,
+    "sha256": "3d93877252015d49dbc01160e502530749fff1338adc65dbfa1e35458c8a9ccf",
+    "purpose": ".json",
+    "disposition": "Original test collateral, superseded by merged suite and manual test cases."
+  },
+  {
+    "file": "V2-Claude/.claude-plugin/plugin.json",
+    "bytes": 319,
+    "sha256": "52a9b930f0221d7c37f4d0ef5bd57abfd6347b55779539de016168d97d07c921",
+    "purpose": ".json",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-Claude/agents/model-researcher.md",
+    "bytes": 811,
+    "sha256": "22d29ff38067fd140cbffb2690220e789953d3f825ce32480cc1a47988a85412",
+    "purpose": "Researches one newly released Claude or ChatGPT model for a model profile. Call with the exact model",
+    "disposition": "Identical to plugins/neuralese-1/agents/model-researcher.md"
+  },
+  {
+    "file": "V2-Claude/agents/reviewer.md",
+    "bytes": 919,
+    "sha256": "964e4de64f2f0eda4a9cf483810dd000b6a91dc5cef797e84d9ebf77dc331385",
+    "purpose": "Fresh, independent final review of an upgrade or other consequential output against the original req",
+    "disposition": "Identical to plugins/neuralese-1/agents/reviewer.md"
+  },
+  {
+    "file": "V2-Claude/agents/skill-auditor.md",
+    "bytes": 1042,
+    "sha256": "94908b0f431c6c58b5a59be0b2b3de401073f2bc266b82d50cf3fcc6badff2f7",
+    "purpose": "Read-only diagnosis of a skill, plugin, prompt or agent set before it is upgraded. Call with the pat",
+    "disposition": "Identical to plugins/neuralese-1/agents/skill-auditor.md"
+  },
+  {
+    "file": "V2-Claude/agents/upgrader.md",
+    "bytes": 1213,
+    "sha256": "0724554805e447e4f2b729be8de2d36b0d32744e94989ffea2558fde04ed3a17",
+    "purpose": "Writes the upgraded candidate of a skill, plugin, prompt or agent from an agreed diagnosis, in a wor",
+    "disposition": "Identical to plugins/neuralese-1/agents/upgrader.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-build/assets/handover.md",
+    "bytes": 428,
+    "sha256": "4412f2f251e17536f4147b91fdc91d87f60a3459875f3a4a4d728752937812aa",
+    "purpose": "Handover",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-build/assets/handover.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-build/references/brief-and-boundaries.md",
+    "bytes": 1671,
+    "sha256": "4e0da1753ed0e42a7604d247afbff60a420769d4ea4a6109a91e154b9afad4c7",
+    "purpose": "Framework: the brief and its boundaries",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-build/references/brief-and-boundaries.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-build/references/new-prompting.md",
+    "bytes": 7954,
+    "sha256": "5dc5a8e8fa790a86c0d8cd5255c6ee11e074dc21d798a2498ba62bd38dc7e24e",
+    "purpose": "New Prompting: ambition with instruments",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-build/references/new-prompting.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-build/references/verification-funnel.md",
+    "bytes": 1475,
+    "sha256": "e4b5ed63af1faab690198b5a210040e5c154e3d95e42f2c6ccb72f7271b7e3d9",
+    "purpose": "Framework: the verification funnel",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-build/references/verification-funnel.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-build/references/workflow.md",
+    "bytes": 5222,
+    "sha256": "5812ba22b39d4fb834e098fb64f1aef5f03c3be9b102e23f4777529cc6a50c64",
+    "purpose": "Pipeline: from first idea to a safe team of agents",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-build/references/workflow.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-playbooks/references/01-source-talks.md",
+    "bytes": 14619,
+    "sha256": "90b9a11c462ce5b38c4ec7e82d102ddb1eddb8fcf6b81db2895d5a5eb244bb0a",
+    "purpose": "PART 1 — THE FOUR TALKS, DISTILLED",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/01-source-talks.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-playbooks/references/02-specifications.md",
+    "bytes": 14219,
+    "sha256": "7520d8ebfa05b76aad399961e11449a9a75d7a2479f4eab03d38c29a8f7afcc0",
+    "purpose": "PART 2 — SPECIFICATIONS AS THE NEW SOURCE CODE",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/02-specifications.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-playbooks/references/03-agents.md",
+    "bytes": 15080,
+    "sha256": "eb8449e3d9214960ac36114beec69d06f59214fdd22dcb7fba657a9f4ada67a5",
+    "purpose": "PART 3 — BUILDING EFFECTIVE AGENTS",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/03-agents.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-playbooks/references/04-context-harness.md",
+    "bytes": 17115,
+    "sha256": "01631f3df2b4b2e8a4e2744441b462bc92fe6ca777c2a6254ef230093bfabd8e",
+    "purpose": "PART 4 — CONTEXT ENGINEERING, HARNESSES, SKILLS, SECURITY AND DISCIPLINE",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/04-context-harness.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-playbooks/references/05-ambition.md",
+    "bytes": 11328,
+    "sha256": "d79ec3022e1642ae88b5425188bf6591075245859b97c00d8f48cc28ef186ff1",
+    "purpose": "PART 5 — AMBITIOUS PROMPTING",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/05-ambition.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-playbooks/references/06-craft.md",
+    "bytes": 8073,
+    "sha256": "b04853536b5cc31826bd3c0904864dc2aafde3d1893c5e46ca677d0be9c2c599",
+    "purpose": "PART 6 — GENERAL PROMPTING CRAFT FOR CLAUDE AND CHATGPT",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/06-craft.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-playbooks/references/06-new-prompting.md",
+    "bytes": 6022,
+    "sha256": "8ef284dd5c360e3bcb6222d4b1529e1edf89b413960ece11e3fea6b16797a96f",
+    "purpose": "Master prompts: New Prompting",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/06-new-prompting.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-playbooks/references/07-playbooks.md",
+    "bytes": 10108,
+    "sha256": "4834290c14cbdfe2214dcbb00250b89d3ccbcab70a8eaaf9d98e4185c91924e6",
+    "purpose": "PART 7 — PLAYBOOKS AND REFERENCE",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/07-playbooks.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-playbooks/references/INDEX.md",
+    "bytes": 8248,
+    "sha256": "81111e04b67d8480f2e43d5a563801ee6525a1b28bf28cdc935e18f8a87c432e",
+    "purpose": "Master prompt index",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/INDEX.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/agents/openai.yaml",
+    "bytes": 177,
+    "sha256": "2f4badec0db0cab4e280e9d65ed2ab5e74a837e3055c04a3b30364287401aff1",
+    "purpose": ".yaml",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/agents/openai.yaml"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/latest-models/claude-opus-5-6.md",
+    "bytes": 4287,
+    "sha256": "5947b810427b2ed68b68347a4e249206f5dfc93d733ec165efd0da3ba4f2971f",
+    "purpose": "Claude Opus 5.6",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/latest-models/claude-opus-5-6.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/latest-models/claude-sonnet-5-6.md",
+    "bytes": 4164,
+    "sha256": "a716a04b936a4b2a9e43bdc17fbca575b5ec0b0cb538ee842509160ab4ccd12f",
+    "purpose": "Claude Sonnet 5.6",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/latest-models/claude-sonnet-5-6.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/latest-models/gpt-6-3-astra.md",
+    "bytes": 4763,
+    "sha256": "ca2e3b0f6ec630f48895c150ee94ada0df37c1586ff42563f0124599abb9ffec",
+    "purpose": "GPT-6.3 Astra",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/latest-models/gpt-6-3-astra.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/latest-models/_registry.json",
+    "bytes": 990,
+    "sha256": "2381a4ed98445e8d3fbef75e4b8eb19e6408b34a6618d23ab3a6418ecfb5ea6f",
+    "purpose": ".json",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/latest-models/_registry.json"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/pipelines/final-review.md",
+    "bytes": 1394,
+    "sha256": "0f8f7ce5525d02519faaa40f47211b66cfc31be63417157b8b2fc2f1a97c0855",
+    "purpose": "Pipeline: Final review",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/pipelines/final-review.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/pipelines/refresh-models.md",
+    "bytes": 4125,
+    "sha256": "a65d7c2f77815e88785437a50ea12b238c936e8d0bf314948622dd2ad940cb2f",
+    "purpose": "Pipeline: Refresh model evidence (auto-update)",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/pipelines/refresh-models.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/pipelines/upgrade-agent.md",
+    "bytes": 1725,
+    "sha256": "92d6def708654aada6793df077b0b6a442277c0ffe8efd28b6a45a370be6ecf0",
+    "purpose": "Pipeline: Upgrade agents and agent teams",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/pipelines/upgrade-agent.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/pipelines/upgrade-prompt.md",
+    "bytes": 1498,
+    "sha256": "a37514b99d72efcf808d3949c3bcb1d9091d38eb49688266913765892ca26bdd",
+    "purpose": "Pipeline: Upgrade a prompt",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/pipelines/upgrade-prompt.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/pipelines/upgrade-skill.md",
+    "bytes": 5425,
+    "sha256": "9b83eb807246e458642bf3e2744aa099b105d829bc0e511618f4bb3f06b1df28",
+    "purpose": "Pipeline: Upgrade a skill or plugin",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/references/ambition.md",
+    "bytes": 3049,
+    "sha256": "0c843ac0f8f01c49f9cf65e1c9ad2a0f33e989003424bd3c4da6dc3e15b6128e",
+    "purpose": "Making it More Ambitious",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/ambition.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/references/Ambitious Glossary.md",
+    "bytes": 15884,
+    "sha256": "241a383777b9c2eb367760f559cfbb0d4132c6afac48ebe352a0ee883d7fc8c8",
+    "purpose": "Ambitious Glossary",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/Ambitious Glossary.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/references/anti-patterns.md",
+    "bytes": 5701,
+    "sha256": "372b7e29a17b1edde325486cb824795adf5e8f841a8e83f227bcbf682ef947f7",
+    "purpose": "Catalogue: outdated and harmful patterns",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/anti-patterns.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/references/batch-and-resume.md",
+    "bytes": 1672,
+    "sha256": "a09d32d1ebbff9ec08d565d55e3214fff38e082c614810c18fba95155d41a8cf",
+    "purpose": "Large libraries, resumption and rollback",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/batch-and-resume.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/references/bilingual.md",
+    "bytes": 1360,
+    "sha256": "67fa71394a7fe95d64ad0098cdbaafeb05e7be6f567f9b9d6ad49af432f4971c",
+    "purpose": "English, Persian and mixed requests",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/bilingual.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/references/evaluation.md",
+    "bytes": 1761,
+    "sha256": "be5c0183d7d527727be541a2af4a395a8b9c2397bd8f32d804bbf04bde8d8ac3",
+    "purpose": "Proving an upgrade is better",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/evaluation.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/references/lens-agent.md",
+    "bytes": 2155,
+    "sha256": "1bf91a45078235b1ada5b67ee3800d79949572b62302d08aaf087d6f04bc85cb",
+    "purpose": "Lens: agents, subagents and agent teams",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/lens-agent.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/references/lens-prompt.md",
+    "bytes": 2022,
+    "sha256": "e24687386361ae104843442657af23fc0e4bbcfd49d709b947e5d744c3f6888e",
+    "purpose": "Lens: what a strong prompt has",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/lens-prompt.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/references/platforms.md",
+    "bytes": 3402,
+    "sha256": "956a2ecb02b925c4f3172e73bc95f46dd5ed7a227e641d7e8fce915631f9d103",
+    "purpose": "Formats, limits and platforms (checked 23 December 2026)",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/references/security-intake.md",
+    "bytes": 2325,
+    "sha256": "60c69e8e53c7f8e28456a6673e6751cb91d62bdfd5fe776ac1b5d4d99d0f826b",
+    "purpose": "Security checks for skills, plugins and agent setups",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/security-intake.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/references/sources.md",
+    "bytes": 35313,
+    "sha256": "792b119bcea64249f7edb0ab4e93d2bfc01dd13461ebac0ee431ba8639011e33",
+    "purpose": "Sources",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/sources.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/references/what-old-skills-lack.md",
+    "bytes": 1972,
+    "sha256": "3c9c9c95848b015f9457dd5a8e778a433867f84b7fbe7ad1ec7d6fd9d7351608",
+    "purpose": "What old skills usually lack (ADD verdicts)",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/what-old-skills-lack.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/scripts/ambitious.py",
+    "bytes": 12212,
+    "sha256": "a7cd87bd0e100839b06f60e308063662f9528578fd78a6109caee1fffa44046d",
+    "purpose": "Make a prompt more ambitious using references/\"Ambitious Glossary.md\".",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/scripts/ambitious.py"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/scripts/build_router.py",
+    "bytes": 1088,
+    "sha256": "ac3366546be3be513dd1b9e4773b7e7992e918ab2e29ec990450c260e21bf8c4",
+    "purpose": "Write ROUTER.md from router-index.json. Usage: build_router.py SKILLDIR\"\"\"",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/scripts/build_router.py"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/scripts/detectors.json",
+    "bytes": 3038,
+    "sha256": "e0d46969e0e39bb8b50bc72b11a235628472e2aee33dcfec6aa87e7284cced14",
+    "purpose": ".json",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/scripts/intake.py",
+    "bytes": 5140,
+    "sha256": "9aef362787456840ee22f71f05268dc7b19f8e412c9bbdb63bcf00dc8b24e5a3",
+    "purpose": "Safely copy a skill folder or ZIP into <job>/original and inventory it. Never executes anything.",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/scripts/models.py",
+    "bytes": 3983,
+    "sha256": "4fd126c8a2143b6522e7eddae09bc0878ee42747c92d84869bcef6580e4d315a",
+    "purpose": "Maintain the 3-6 model profiles. The profile .md must already be written (add) before a real run.",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/scripts/package.py",
+    "bytes": 1215,
+    "sha256": "02ec30304e32844e460f107c3b4e0b8e3a7b0c7b0bd131a610a91aeb29074d1d",
+    "purpose": "Zip a skill folder or plugin folder with one enclosing directory, then re-open it to verify.",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/scripts/picks.json",
+    "bytes": 4688,
+    "sha256": "a48e2003ededbc28610ddae15903469fca287ccdcefdc5559ad5add99fe786b7",
+    "purpose": ".json",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/scripts/picks.json"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/scripts/protect.py",
+    "bytes": 4124,
+    "sha256": "2fc6a0d4c095fd59ba6bf7e030b65c4451ff4dac51d633bc9f63f7d890968382",
+    "purpose": "Record protected lines of an old skill and check the candidate still carries them.",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/scripts/scan.py",
+    "bytes": 2357,
+    "sha256": "182e1e476c8461e82adf117f65b0ac2acd057ff3a0039986ea2b48b94d2c6ecd",
+    "purpose": "Flag candidate anti-patterns and risks in a skill folder or file. Read-only. A hit is a lead, not a",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/scripts/selftest.py",
+    "bytes": 6777,
+    "sha256": "b9175e2e3fab2fcdc891ec349397ac0c85b6dccd197259cdc619d0ca9a9c95ef",
+    "purpose": "Seeded tests for the bundled scripts, using temporary fake data only. Usage: selftest.py\"\"\"",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/scripts/validate.py",
+    "bytes": 5653,
+    "sha256": "1dfa864cd60684fac54276b5459807c63088fe1db35a4926a2b99012246a1929",
+    "purpose": "Validate a skill folder: frontmatter, size, links, JSON, Python syntax, code fences and, if present,",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V1/skills/neuralese-1/assets/model-profile-template.md",
+    "bytes": 653,
+    "sha256": "63e2a1fe9a64797d4e5ea0ef9b048138df7e65f09bab64526aa310c54f892c5b",
+    "purpose": "[Display name] (`[exact-id]`)",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/assets/protected-contract-template.json",
+    "bytes": 300,
+    "sha256": "4cd9379bea1226559ad68d75b0c407df41b2748878a4e409b08cde9371f57489",
+    "purpose": ".json",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/assets/upgrade-report-template.md",
+    "bytes": 572,
+    "sha256": "f7556187a6e8626bf0d1d398ba581631595adc60b131831992d5c6432e8b9eb6",
+    "purpose": "Upgrade report: [skill] [old version] → [new version]",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/concepts/ambition.md",
+    "bytes": 1961,
+    "sha256": "55497d0688574a7a6a038f04f731688806b775b89f54a4f25e8c2b0ed5f69ff0",
+    "purpose": "Ambitious prompting",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/concepts/new-prompting.md",
+    "bytes": 10205,
+    "sha256": "b6dbf3dbed96993175fc75ab9effd40c639ed0f33d2fa456acce141c6f76215a",
+    "purpose": "New Prompting",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/concepts/prompting-craft.md",
+    "bytes": 2517,
+    "sha256": "afdc7f9ec9ba58a511caf5c07738a91ac0ca26b952024c11cf83e53c340e269d",
+    "purpose": "General prompting craft",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/frameworks/ambition-dimensions.md",
+    "bytes": 2212,
+    "sha256": "f2d4b7cf99c3dbeb65b888a2855021e453146bea915f7ee243a52030cfcad592",
+    "purpose": "Framework: dimensions and goal types for ambition",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/frameworks/control-selection.md",
+    "bytes": 1127,
+    "sha256": "4002e41d5529a3d70f0498baf96f461d538e6952534adc577c7c7cff6aa30843",
+    "purpose": "Framework: guidance or hard control",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/frameworks/control-selection.md"
+  },
+  {
+    "file": "V1/skills/neuralese-1/frameworks/escalation-ladder.md",
+    "bytes": 2118,
+    "sha256": "aa10c9ff4301c55d0fd4e428a766606aef30fbfb0bd2b175ce50d1cb8c34a8b6",
+    "purpose": "Framework: how much system to build",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/frameworks/intent-contract.md",
+    "bytes": 1286,
+    "sha256": "77fd15b4c54b5e43d2a142f8f11a9703e421aaabc4cf3159b1da7a292fe25b47",
+    "purpose": "Framework: the intent contract",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/frameworks/intent-contract.md"
+  },
+  {
+    "file": "V1/skills/neuralese-1/frameworks/upgrade-scorecard.md",
+    "bytes": 1932,
+    "sha256": "50c74a6d12284079814eac70f7052ed73361009ee98ad7a5bfb07ffd2d53217d",
+    "purpose": "Framework: upgrade levels and scorecard",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/frameworks/upgrade-scorecard.md"
+  },
+  {
+    "file": "V1/skills/neuralese-1/frameworks/verification-funnel.md",
+    "bytes": 1178,
+    "sha256": "e20cdcd44b507fe43e538fee4742c3f31bdd0c95c637f1ac6e3d683b1e8010c2",
+    "purpose": "Framework: verification funnel",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/latest-models/claude-opus-5-6.md",
+    "bytes": 3548,
+    "sha256": "ded606c537542594628ac7f0e5ce4d20b1aeab08bdc5fc1f8450070a24393595",
+    "purpose": "Claude Opus 5.6 (`claude-opus-5-6`)",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/latest-models/claude-sonnet-5-6.md",
+    "bytes": 3265,
+    "sha256": "c763893a54b1f3eac10fd8cccd1daed1b7832a38d6f7bfd6a411ea9a0fba1837",
+    "purpose": "Claude Sonnet 5.6 (`claude-sonnet-5-6`)",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/latest-models/gpt-6-3-astra.md",
+    "bytes": 3179,
+    "sha256": "d3eeae8b2db280c2780eec7372548f87f0e7d8813e8b4e02eea7c08e9fe6ffdd",
+    "purpose": "GPT-6.3 Astra (`gpt-6.3-astra`)",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/latest-models/_registry.json",
+    "bytes": 1596,
+    "sha256": "75a63e62694b4b3bb3fcfc6b6ffdb4252d7c4319f9ea9d28ee2002315db1f5f3",
+    "purpose": ".json",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/pipelines/final-review.md",
+    "bytes": 1655,
+    "sha256": "d347c0de2b947c04233f43e4240fea9bdc655c6e8be3c212ef2a6a68dc6dd972",
+    "purpose": "Pipeline: final review",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/pipelines/make-more-ambitious.md",
+    "bytes": 2152,
+    "sha256": "e3566f017a7dbd6ae4dc5bb3c32d565fb76d96b31c22018f6d1e51f7c063182c",
+    "purpose": "Pipeline: make it more ambitious",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/pipelines/update-models.md",
+    "bytes": 3484,
+    "sha256": "959a4b772fcd61d1f9b3f85a31db7ec218472c9f2e78dac47156b9829c883e4c",
+    "purpose": "Pipeline: update model profiles",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/pipelines/upgrade-agent.md",
+    "bytes": 2455,
+    "sha256": "f88bb205c6a2c9e15669ff678be17a8993524cd516bdb792810290ef77fafad7",
+    "purpose": "Pipeline: upgrade agents",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/pipelines/upgrade-live.md",
+    "bytes": 1539,
+    "sha256": "f0c0ef3eb79db05bf7c38b5c8d65149de5538ba0b4b8897aafc3f8c9611f7e34",
+    "purpose": "Pipeline: live upgrade (use an old skill, prompt or agent upgraded, without editing it)",
+    "disposition": "Adapted to V2"
+  },
+  {
+    "file": "V1/skills/neuralese-1/pipelines/upgrade-prompt.md",
+    "bytes": 1394,
+    "sha256": "67f99924a3b1c3f98c72a5a50e34b82da14cb141578d91f6eae3235344afc83e",
+    "purpose": "Pipeline: upgrade a prompt",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/pipelines/upgrade-skill.md",
+    "bytes": 5634,
+    "sha256": "ef57eda73128b6479cafa43b5e4e224998d83c68abfe4af5b14c745ba162f8d6",
+    "purpose": "Pipeline: permanent upgrade of a skill or plugin",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/prompts/ambition.md",
+    "bytes": 7867,
+    "sha256": "72369202fc0a43b519dc8ceb3837d03cc87ee3aaf5c31f0a8021f85606b33937",
+    "purpose": "Master prompts: ambition",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/prompts/upgrade.md",
+    "bytes": 3851,
+    "sha256": "d1aa012418d7d1f1bca287b5827dbb8729fc58e3c37a1a881110d63423cd0553",
+    "purpose": "Master prompts: Upgrade",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/references/Ambitious Glossary.md",
+    "bytes": 25893,
+    "sha256": "3c69dc82d2e9fe62e7c73f6c692f94fb255704bf3f6a0fd8910e18e3ae2e1f57",
+    "purpose": "Ambitious Glossary",
+    "disposition": "Identical to docs/Ambitious-Glossary-V1.md"
+  },
+  {
+    "file": "V1/skills/neuralese-1/references/anti-patterns.md",
+    "bytes": 4593,
+    "sha256": "13fc90390b0777936d4489619a704c1d4fd6a626d5725d9182d19e071d622d12",
+    "purpose": "Detection catalogue",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/references/bilingual.md",
+    "bytes": 1183,
+    "sha256": "a2e475c569fcc2082095e93fa14a0f991494d81447f3590c8fb337ae87dabea1",
+    "purpose": "English, Persian and mixed input",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/references/evaluation.md",
+    "bytes": 1303,
+    "sha256": "8f104ef4c324d8cb6aac844ce29265bec64f82672fb11da96f2d7b48c49e76ba",
+    "purpose": "Showing that an upgrade is better",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/references/examples.md",
+    "bytes": 1873,
+    "sha256": "08de6e415be9c659edf6dc90b579d378d2376b77688417074e85f6b01ff01759",
+    "purpose": "Worked examples",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/references/intake-safety.md",
+    "bytes": 1309,
+    "sha256": "ebf4f5fea9d38b3463e5c7a84d54fa36ad8f48939cd4e210359408764b202329",
+    "purpose": "Safe intake of an unknown skill or plugin",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/references/platforms.md",
+    "bytes": 1894,
+    "sha256": "ef4e7a164bee473b6fe5c1ed8c11f13fee34c48fa0aa5555d7db893bbbb65a1e",
+    "purpose": "Formats, limits and persistence",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/references/protected-contracts.md",
+    "bytes": 1054,
+    "sha256": "05fd59912b847cb0888d5885d1aeb15b1253997d80b4ac13a5da0b02872fdce8",
+    "purpose": "What an upgrade must not lose",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/protected-contracts.md"
+  },
+  {
+    "file": "V1/skills/neuralese-1/references/sources.md",
+    "bytes": 41161,
+    "sha256": "e1aa13eb8fd743f90c0b521f8cf9504fe0fc535bdd3b2074289066dd82017145",
+    "purpose": "Sources",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/scripts/ambitionize.py",
+    "bytes": 12653,
+    "sha256": "5de33a6c9a05c509ac9d0b33ee0274318fcfa60843b5d96ccea83249c69fdb48",
+    "purpose": "Raise the ambition of a prompt using references/Ambitious Glossary.md.",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/scripts/audit_skill.py",
+    "bytes": 7451,
+    "sha256": "5bb589cfb14c82c5dc74699c32ce9dcc776452ac7378c53d86e2379b7af570ae",
+    "purpose": "Static review cues for a skill folder or instruction file. Never edits and never runs the target.",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/scripts/compare.py",
+    "bytes": 4130,
+    "sha256": "aff1c7bf4d3273f63dd4cc4c65bfa822e0878d7d214c592d098ad712ea1225a3",
+    "purpose": "Compare an original skill with its upgraded candidate.",
+    "disposition": "Adapted to V2"
+  },
+  {
+    "file": "V1/skills/neuralese-1/scripts/inventory.py",
+    "bytes": 6091,
+    "sha256": "8c5275eed69fcdaf21ab86218ff12c855461039ac244d8563be0654e37831f8a",
+    "purpose": "Safe intake of a skill folder or ZIP. Reads and hashes; never runs anything from the target.",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/scripts/models.py",
+    "bytes": 4364,
+    "sha256": "5d058fa9272139b2bb1af971ccf812a2e9dba18b6987edd9000a7f756401c921",
+    "purpose": "Manage latest-models/.",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1/scripts/qc.py",
+    "bytes": 4366,
+    "sha256": "521449cfbfb4c3c09fe59f1d05ba76401b5687de70fa319596c3e06dc408fc83",
+    "purpose": "Structural checks for the Neuralese-1 skill, plus the library skill when it sits beside it.",
+    "disposition": "Retained in source only. See V1 decisions."
+  },
+  {
+    "file": "V1/skills/neuralese-1-library/concepts/agents.md",
+    "bytes": 4292,
+    "sha256": "fa9e3468772122f0c286fb948ac527aef557b1d4b52661cb33eaf4b6c816716e",
+    "purpose": "Agents, tools and evaluation",
+    "disposition": "Replaced by Playbooks and the standalone Operator Booklet."
+  },
+  {
+    "file": "V1/skills/neuralese-1-library/concepts/context-engineering.md",
+    "bytes": 3166,
+    "sha256": "4561664bc29a5ffa2eb149f8f5e54555ab93ca1e7246193bdd64201ef73a3bfd",
+    "purpose": "Context engineering and long-running work",
+    "disposition": "Replaced by Playbooks and the standalone Operator Booklet."
+  },
+  {
+    "file": "V1/skills/neuralese-1-library/concepts/harness-security-discipline.md",
+    "bytes": 4084,
+    "sha256": "a3ec7995c5954e9f83090157867cfa1dc72a62011935e31df8ba287f439d05d2",
+    "purpose": "Harness, security and discipline",
+    "disposition": "Replaced by Playbooks and the standalone Operator Booklet."
+  },
+  {
+    "file": "V1/skills/neuralese-1-library/concepts/specifications.md",
+    "bytes": 4248,
+    "sha256": "462531a3ce362eb3966555687cb990d64358d09ca46fd661fa27a8a04d809eed",
+    "purpose": "Specifications",
+    "disposition": "Replaced by Playbooks and the standalone Operator Booklet."
+  },
+  {
+    "file": "V1/skills/neuralese-1-library/pipelines/new-prompting-workflow.md",
+    "bytes": 7605,
+    "sha256": "1e334298d2281fa9dbf131402b34db5d82893002ff1865a4851203f493547f1b",
+    "purpose": "Pipeline: the New Prompting workflow",
+    "disposition": "Replaced by Playbooks and the standalone Operator Booklet."
+  },
+  {
+    "file": "V1/skills/neuralese-1-library/pipelines/playbooks.md",
+    "bytes": 4419,
+    "sha256": "cd7beaea8a869f0ea603d0c86c869f021b32cf8212667eab0edf0ae544ef2c17",
+    "purpose": "Pipeline: playbooks and checklists",
+    "disposition": "Replaced by Playbooks and the standalone Operator Booklet."
+  },
+  {
+    "file": "V1/skills/neuralese-1-library/prompts/agents.md",
+    "bytes": 9006,
+    "sha256": "1af99545bb08ec4a0dd95749584c958a5e00bebb0c2dad4137f2f119dd5fc733",
+    "purpose": "Master prompts: agents",
+    "disposition": "Replaced by Playbooks and the standalone Operator Booklet."
+  },
+  {
+    "file": "V1/skills/neuralese-1-library/prompts/context-harness.md",
+    "bytes": 9954,
+    "sha256": "c2ab3f4f5dea3e14d55163a36195e30ffb7e5f4a19586fa1ddc9612e69dcd88a",
+    "purpose": "Master prompts: context, harness, discipline",
+    "disposition": "Replaced by Playbooks and the standalone Operator Booklet."
+  },
+  {
+    "file": "V1/skills/neuralese-1-library/prompts/craft.md",
+    "bytes": 6081,
+    "sha256": "5911a791522fba4ec539e3b09ad61b176e1e9d94ad8194d7626d7ed6a7496422",
+    "purpose": "Master prompts: craft and workflows",
+    "disposition": "Replaced by Playbooks and the standalone Operator Booklet."
+  },
+  {
+    "file": "V1/skills/neuralese-1-library/prompts/new-prompting.md",
+    "bytes": 7196,
+    "sha256": "d636902320333adf63b90e9724740155847d46a3637f780378a3c78b33977245",
+    "purpose": "Master prompts: New Prompting",
+    "disposition": "Replaced by Playbooks and the standalone Operator Booklet."
+  },
+  {
+    "file": "V1/skills/neuralese-1-library/prompts/specs.md",
+    "bytes": 10340,
+    "sha256": "31481aa867490df9a66b92f455d1b6a77296094039c9745c2dcc1288b5e1ddbd",
+    "purpose": "Master prompts: specifications",
+    "disposition": "Replaced by Playbooks and the standalone Operator Booklet."
+  },
+  {
+    "file": "V1/skills/neuralese-1-library/references/glossary.md",
+    "bytes": 1474,
+    "sha256": "907f0fd3058d7280ecaa18df9a5b1fb1c24427645db367f3e5e708cd77a4f2d1",
+    "purpose": "Glossary",
+    "disposition": "Replaced by Playbooks and the standalone Operator Booklet."
+  },
+  {
+    "file": "V1/tests/fixtures/report-helper/SKILL.md.fixture",
+    "bytes": 509,
+    "sha256": "380d40c07b7954f5be4fffd10e443d17818bf82ac1b7766d0e64a360d3a6b60d",
+    "purpose": "Helps with reports.",
+    "disposition": "Original test collateral, superseded by merged suite and manual test cases."
+  },
+  {
+    "file": "V1/tests/fixtures/report-helper-upgraded/SKILL.md.fixture",
+    "bytes": 758,
+    "sha256": "75e0b07635f8844294790a07d7de8f38e71c2c5988fb24a8602d1ea748c2b1c9",
+    "purpose": "Builds the sales report from a CSV, with totals computed by script and checked against the source. U",
+    "disposition": "Original test collateral, superseded by merged suite and manual test cases."
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-build/SKILL.md",
+    "bytes": 1414,
+    "sha256": "fa8c1f98a3d88bffeacbccfcde2fa72e32a746622ced481e592c5fd9c7c8cf3f",
+    "purpose": "Takes an idea to a finished, proven app, site, tool, video, document or other piece of work using a",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-build/SKILL.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-playbooks/SKILL.md",
+    "bytes": 1348,
+    "sha256": "98e6cbbb86143c81c7d57911c19ec383e6b51765786b1319fd7e08d761252eee",
+    "purpose": "Library of 68 master prompts and concise guides on specs, agents, context and harness engineering, a",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/SKILL.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/router-index.json",
+    "bytes": 4893,
+    "sha256": "774349c7fcd37e144ef5babb9903ec9c1c522321c1cb06ff6f817627b971449c",
+    "purpose": ".json",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/ROUTER.md",
+    "bytes": 3789,
+    "sha256": "451f4ba137e660ea32e52ef1afbaa864ece8bc5b5663d4e76c794f5f6b45b6c6",
+    "purpose": "Router",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/SKILL.md",
+    "bytes": 3046,
+    "sha256": "5a9390e3d529a38976756b08853b6fb6281656a1577bf05c5c75c99906da80b1",
+    "purpose": "Upgrades skills, plugins, prompts, system prompts and AI agents so they perform markedly better on c",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/assets/templates/agent-brief.md",
+    "bytes": 301,
+    "sha256": "11f91b3b554e109d7732248dddbfab7377c8b35cc8485664666913fbb5d0dabb",
+    "purpose": "Worker brief",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/assets/templates/agent-brief.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/assets/templates/model-profile.md",
+    "bytes": 1021,
+    "sha256": "8e4989695801f5ff6d16aff3794b0e3a3424051423df13fd833ca77ff34acc8a",
+    "purpose": "<Model display name>",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/assets/templates/model-profile.md"
+  },
+  {
+    "file": "V2-OpenAI/skills/neuralese-upgrade/assets/templates/upgrade-report.md",
+    "bytes": 859,
+    "sha256": "fd953fe861ee42790d48f82ded324a6b3e356e091b6e0f5eae83f57849bb9725",
+    "purpose": "Upgrade report: <skill name> <old version> → <new version>",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/assets/templates/upgrade-report.md"
+  },
+  {
+    "file": "V1/tests/fixtures/report-helper/scripts/total.py",
+    "bytes": 139,
+    "sha256": "fb11ce462f471945f9ec596c427e8acbecf6cfecb7583276b8610e6bb1ef40c0",
+    "purpose": ".py",
+    "disposition": "Original test collateral, superseded by merged suite and manual test cases."
+  },
+  {
+    "file": "V1/tests/fixtures/report-helper-upgraded/scripts/total.py",
+    "bytes": 139,
+    "sha256": "fb11ce462f471945f9ec596c427e8acbecf6cfecb7583276b8610e6bb1ef40c0",
+    "purpose": ".py",
+    "disposition": "Original test collateral, superseded by merged suite and manual test cases."
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-build/assets/handover.md",
+    "bytes": 428,
+    "sha256": "4412f2f251e17536f4147b91fdc91d87f60a3459875f3a4a4d728752937812aa",
+    "purpose": "Handover",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-build/assets/handover.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-build/references/brief-and-boundaries.md",
+    "bytes": 1671,
+    "sha256": "4e0da1753ed0e42a7604d247afbff60a420769d4ea4a6109a91e154b9afad4c7",
+    "purpose": "Framework: the brief and its boundaries",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-build/references/brief-and-boundaries.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-build/references/new-prompting.md",
+    "bytes": 7954,
+    "sha256": "5dc5a8e8fa790a86c0d8cd5255c6ee11e074dc21d798a2498ba62bd38dc7e24e",
+    "purpose": "New Prompting: ambition with instruments",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-build/references/new-prompting.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-build/references/verification-funnel.md",
+    "bytes": 1475,
+    "sha256": "e4b5ed63af1faab690198b5a210040e5c154e3d95e42f2c6ccb72f7271b7e3d9",
+    "purpose": "Framework: the verification funnel",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-build/references/verification-funnel.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-build/references/workflow.md",
+    "bytes": 5222,
+    "sha256": "5812ba22b39d4fb834e098fb64f1aef5f03c3be9b102e23f4777529cc6a50c64",
+    "purpose": "Pipeline: from first idea to a safe team of agents",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-build/references/workflow.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-playbooks/references/01-source-talks.md",
+    "bytes": 14619,
+    "sha256": "90b9a11c462ce5b38c4ec7e82d102ddb1eddb8fcf6b81db2895d5a5eb244bb0a",
+    "purpose": "PART 1 — THE FOUR TALKS, DISTILLED",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/01-source-talks.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-playbooks/references/02-specifications.md",
+    "bytes": 14219,
+    "sha256": "7520d8ebfa05b76aad399961e11449a9a75d7a2479f4eab03d38c29a8f7afcc0",
+    "purpose": "PART 2 — SPECIFICATIONS AS THE NEW SOURCE CODE",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/02-specifications.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-playbooks/references/03-agents.md",
+    "bytes": 15080,
+    "sha256": "eb8449e3d9214960ac36114beec69d06f59214fdd22dcb7fba657a9f4ada67a5",
+    "purpose": "PART 3 — BUILDING EFFECTIVE AGENTS",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/03-agents.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-playbooks/references/04-context-harness.md",
+    "bytes": 17115,
+    "sha256": "01631f3df2b4b2e8a4e2744441b462bc92fe6ca777c2a6254ef230093bfabd8e",
+    "purpose": "PART 4 — CONTEXT ENGINEERING, HARNESSES, SKILLS, SECURITY AND DISCIPLINE",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/04-context-harness.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-playbooks/references/05-ambition.md",
+    "bytes": 11328,
+    "sha256": "d79ec3022e1642ae88b5425188bf6591075245859b97c00d8f48cc28ef186ff1",
+    "purpose": "PART 5 — AMBITIOUS PROMPTING",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/05-ambition.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-playbooks/references/06-craft.md",
+    "bytes": 8073,
+    "sha256": "b04853536b5cc31826bd3c0904864dc2aafde3d1893c5e46ca677d0be9c2c599",
+    "purpose": "PART 6 — GENERAL PROMPTING CRAFT FOR CLAUDE AND CHATGPT",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/06-craft.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-playbooks/references/06-new-prompting.md",
+    "bytes": 6022,
+    "sha256": "8ef284dd5c360e3bcb6222d4b1529e1edf89b413960ece11e3fea6b16797a96f",
+    "purpose": "Master prompts: New Prompting",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/06-new-prompting.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-playbooks/references/07-playbooks.md",
+    "bytes": 10108,
+    "sha256": "4834290c14cbdfe2214dcbb00250b89d3ccbcab70a8eaaf9d98e4185c91924e6",
+    "purpose": "PART 7 — PLAYBOOKS AND REFERENCE",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/07-playbooks.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-playbooks/references/INDEX.md",
+    "bytes": 8248,
+    "sha256": "81111e04b67d8480f2e43d5a563801ee6525a1b28bf28cdc935e18f8a87c432e",
+    "purpose": "Master prompt index",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-playbooks/references/INDEX.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/agents/openai.yaml",
+    "bytes": 177,
+    "sha256": "2f4badec0db0cab4e280e9d65ed2ab5e74a837e3055c04a3b30364287401aff1",
+    "purpose": ".yaml",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/agents/openai.yaml"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/latest-models/claude-opus-5-6.md",
+    "bytes": 4287,
+    "sha256": "5947b810427b2ed68b68347a4e249206f5dfc93d733ec165efd0da3ba4f2971f",
+    "purpose": "Claude Opus 5.6",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/latest-models/claude-opus-5-6.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/latest-models/claude-sonnet-5-6.md",
+    "bytes": 4164,
+    "sha256": "a716a04b936a4b2a9e43bdc17fbca575b5ec0b0cb538ee842509160ab4ccd12f",
+    "purpose": "Claude Sonnet 5.6",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/latest-models/claude-sonnet-5-6.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/latest-models/gpt-6-3-astra.md",
+    "bytes": 4763,
+    "sha256": "ca2e3b0f6ec630f48895c150ee94ada0df37c1586ff42563f0124599abb9ffec",
+    "purpose": "GPT-6.3 Astra",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/latest-models/gpt-6-3-astra.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/latest-models/_registry.json",
+    "bytes": 990,
+    "sha256": "2381a4ed98445e8d3fbef75e4b8eb19e6408b34a6618d23ab3a6418ecfb5ea6f",
+    "purpose": ".json",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/latest-models/_registry.json"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/pipelines/final-review.md",
+    "bytes": 1394,
+    "sha256": "0f8f7ce5525d02519faaa40f47211b66cfc31be63417157b8b2fc2f1a97c0855",
+    "purpose": "Pipeline: Final review",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/pipelines/final-review.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/pipelines/refresh-models.md",
+    "bytes": 4125,
+    "sha256": "a65d7c2f77815e88785437a50ea12b238c936e8d0bf314948622dd2ad940cb2f",
+    "purpose": "Pipeline: Refresh model evidence (auto-update)",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/pipelines/refresh-models.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/pipelines/upgrade-agent.md",
+    "bytes": 1725,
+    "sha256": "92d6def708654aada6793df077b0b6a442277c0ffe8efd28b6a45a370be6ecf0",
+    "purpose": "Pipeline: Upgrade agents and agent teams",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/pipelines/upgrade-agent.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/pipelines/upgrade-prompt.md",
+    "bytes": 1498,
+    "sha256": "a37514b99d72efcf808d3949c3bcb1d9091d38eb49688266913765892ca26bdd",
+    "purpose": "Pipeline: Upgrade a prompt",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/pipelines/upgrade-prompt.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/pipelines/upgrade-skill.md",
+    "bytes": 5425,
+    "sha256": "9b83eb807246e458642bf3e2744aa099b105d829bc0e511618f4bb3f06b1df28",
+    "purpose": "Pipeline: Upgrade a skill or plugin",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/references/ambition.md",
+    "bytes": 3049,
+    "sha256": "0c843ac0f8f01c49f9cf65e1c9ad2a0f33e989003424bd3c4da6dc3e15b6128e",
+    "purpose": "Making it More Ambitious",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/ambition.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/references/Ambitious Glossary.md",
+    "bytes": 15884,
+    "sha256": "241a383777b9c2eb367760f559cfbb0d4132c6afac48ebe352a0ee883d7fc8c8",
+    "purpose": "Ambitious Glossary",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/Ambitious Glossary.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/references/anti-patterns.md",
+    "bytes": 5701,
+    "sha256": "372b7e29a17b1edde325486cb824795adf5e8f841a8e83f227bcbf682ef947f7",
+    "purpose": "Catalogue: outdated and harmful patterns",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/anti-patterns.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/references/batch-and-resume.md",
+    "bytes": 1672,
+    "sha256": "a09d32d1ebbff9ec08d565d55e3214fff38e082c614810c18fba95155d41a8cf",
+    "purpose": "Large libraries, resumption and rollback",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/batch-and-resume.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/references/bilingual.md",
+    "bytes": 1360,
+    "sha256": "67fa71394a7fe95d64ad0098cdbaafeb05e7be6f567f9b9d6ad49af432f4971c",
+    "purpose": "English, Persian and mixed requests",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/bilingual.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/references/evaluation.md",
+    "bytes": 1761,
+    "sha256": "be5c0183d7d527727be541a2af4a395a8b9c2397bd8f32d804bbf04bde8d8ac3",
+    "purpose": "Proving an upgrade is better",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/evaluation.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/references/lens-agent.md",
+    "bytes": 2155,
+    "sha256": "1bf91a45078235b1ada5b67ee3800d79949572b62302d08aaf087d6f04bc85cb",
+    "purpose": "Lens: agents, subagents and agent teams",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/lens-agent.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/references/lens-prompt.md",
+    "bytes": 2022,
+    "sha256": "e24687386361ae104843442657af23fc0e4bbcfd49d709b947e5d744c3f6888e",
+    "purpose": "Lens: what a strong prompt has",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/lens-prompt.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/references/platforms.md",
+    "bytes": 3402,
+    "sha256": "956a2ecb02b925c4f3172e73bc95f46dd5ed7a227e641d7e8fce915631f9d103",
+    "purpose": "Formats, limits and platforms (checked 23 December 2026)",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/references/security-intake.md",
+    "bytes": 2325,
+    "sha256": "60c69e8e53c7f8e28456a6673e6751cb91d62bdfd5fe776ac1b5d4d99d0f826b",
+    "purpose": "Security checks for skills, plugins and agent setups",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/security-intake.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/references/sources.md",
+    "bytes": 35313,
+    "sha256": "792b119bcea64249f7edb0ab4e93d2bfc01dd13461ebac0ee431ba8639011e33",
+    "purpose": "Sources",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/sources.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/references/what-old-skills-lack.md",
+    "bytes": 1972,
+    "sha256": "3c9c9c95848b015f9457dd5a8e778a433867f84b7fbe7ad1ec7d6fd9d7351608",
+    "purpose": "What old skills usually lack (ADD verdicts)",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/references/what-old-skills-lack.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/scripts/ambitious.py",
+    "bytes": 12212,
+    "sha256": "a7cd87bd0e100839b06f60e308063662f9528578fd78a6109caee1fffa44046d",
+    "purpose": "Make a prompt more ambitious using references/\"Ambitious Glossary.md\".",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/scripts/ambitious.py"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/scripts/build_router.py",
+    "bytes": 1088,
+    "sha256": "ac3366546be3be513dd1b9e4773b7e7992e918ab2e29ec990450c260e21bf8c4",
+    "purpose": "Write ROUTER.md from router-index.json. Usage: build_router.py SKILLDIR\"\"\"",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/scripts/build_router.py"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/scripts/detectors.json",
+    "bytes": 3038,
+    "sha256": "e0d46969e0e39bb8b50bc72b11a235628472e2aee33dcfec6aa87e7284cced14",
+    "purpose": ".json",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/scripts/intake.py",
+    "bytes": 5140,
+    "sha256": "9aef362787456840ee22f71f05268dc7b19f8e412c9bbdb63bcf00dc8b24e5a3",
+    "purpose": "Safely copy a skill folder or ZIP into <job>/original and inventory it. Never executes anything.",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/scripts/models.py",
+    "bytes": 3983,
+    "sha256": "4fd126c8a2143b6522e7eddae09bc0878ee42747c92d84869bcef6580e4d315a",
+    "purpose": "Maintain the 3-6 model profiles. The profile .md must already be written (add) before a real run.",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/scripts/package.py",
+    "bytes": 1215,
+    "sha256": "02ec30304e32844e460f107c3b4e0b8e3a7b0c7b0bd131a610a91aeb29074d1d",
+    "purpose": "Zip a skill folder or plugin folder with one enclosing directory, then re-open it to verify.",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/scripts/picks.json",
+    "bytes": 4688,
+    "sha256": "a48e2003ededbc28610ddae15903469fca287ccdcefdc5559ad5add99fe786b7",
+    "purpose": ".json",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/scripts/picks.json"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/scripts/protect.py",
+    "bytes": 4124,
+    "sha256": "2fc6a0d4c095fd59ba6bf7e030b65c4451ff4dac51d633bc9f63f7d890968382",
+    "purpose": "Record protected lines of an old skill and check the candidate still carries them.",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/scripts/scan.py",
+    "bytes": 2357,
+    "sha256": "182e1e476c8461e82adf117f65b0ac2acd057ff3a0039986ea2b48b94d2c6ecd",
+    "purpose": "Flag candidate anti-patterns and risks in a skill folder or file. Read-only. A hit is a lead, not a",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/scripts/selftest.py",
+    "bytes": 6777,
+    "sha256": "b9175e2e3fab2fcdc891ec349397ac0c85b6dccd197259cdc619d0ca9a9c95ef",
+    "purpose": "Seeded tests for the bundled scripts, using temporary fake data only. Usage: selftest.py\"\"\"",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/scripts/validate.py",
+    "bytes": 5653,
+    "sha256": "1dfa864cd60684fac54276b5459807c63088fe1db35a4926a2b99012246a1929",
+    "purpose": "Validate a skill folder: frontmatter, size, links, JSON, Python syntax, code fences and, if present,",
+    "disposition": "Revised for merged release"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/assets/templates/agent-brief.md",
+    "bytes": 301,
+    "sha256": "11f91b3b554e109d7732248dddbfab7377c8b35cc8485664666913fbb5d0dabb",
+    "purpose": "Worker brief",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/assets/templates/agent-brief.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/assets/templates/model-profile.md",
+    "bytes": 1021,
+    "sha256": "8e4989695801f5ff6d16aff3794b0e3a3424051423df13fd833ca77ff34acc8a",
+    "purpose": "<Model display name>",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/assets/templates/model-profile.md"
+  },
+  {
+    "file": "V2-Claude/skills/neuralese-upgrade/assets/templates/upgrade-report.md",
+    "bytes": 859,
+    "sha256": "fd953fe861ee42790d48f82ded324a6b3e356e091b6e0f5eae83f57849bb9725",
+    "purpose": "Upgrade report: <skill name> <old version> → <new version>",
+    "disposition": "Identical to plugins/neuralese-1/skills/neuralese-upgrade/assets/templates/upgrade-report.md"
+  }
+]

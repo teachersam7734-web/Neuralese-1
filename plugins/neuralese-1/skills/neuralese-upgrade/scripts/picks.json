@@ -1,0 +1,189 @@
+{
+ "effort": {
+  "default": [
+   "Go all out",
+   "Go above and beyond",
+   "Go the extra mile",
+   "Do your very best work, not a first pass",
+   "Give this your deepest and most careful work"
+  ]
+ },
+ "complete": {
+  "default": [
+   "Leave nothing out",
+   "Handle every requirement, including the implied ones",
+   "Don't miss out on anything; check and take care of all the details"
+  ],
+  "game": [
+   "Finish everything; no placeholders, stubs or \"and so on\""
+  ],
+  "app": [
+   "Handle first use, everyday use and failure"
+  ],
+  "web": [
+   "Handle first use, everyday use and failure"
+  ],
+  "code": [
+   "Include the edge cases and the unhappy paths"
+  ],
+  "writing": [
+   "Think of what the reader will ask next and answer it"
+  ],
+  "short": [
+   "Think of what the reader will ask next and answer it"
+  ],
+  "video": [
+   "Cover the whole thing end to end"
+  ],
+  "visual": [
+   "Do the boring parts with the same care as the interesting ones"
+  ],
+  "data": [
+   "Check the whole surface, not a sample"
+  ],
+  "research": [
+   "Include what an expert would notice is missing"
+  ]
+ },
+ "domain": {
+  "game": [
+   "Layer sound, motion and feedback so actions feel good",
+   "Make the {thing} feel alive"
+  ],
+  "video": [
+   "Give animations weight, timing and purpose",
+   "Make the opening seconds impossible to ignore"
+  ],
+  "web": [
+   "Make it look like nothing made from a template",
+   "Make the hierarchy obvious at a glance"
+  ],
+  "app": [
+   "Make the hierarchy obvious at a glance",
+   "Design the empty, loading and error states too"
+  ],
+  "visual": [
+   "Make the hierarchy obvious at a glance",
+   "Choose type and color as deliberately as a top design studio would"
+  ],
+  "code": [
+   "Fix the class of bug, not just this instance",
+   "Write code a new maintainer can follow on first read"
+  ],
+  "writing": [
+   "Write so the busiest reader gets it in one pass",
+   "Lead with what matters most"
+  ],
+  "short": [
+   "Say the hard thing plainly",
+   "Choose the precise word"
+  ],
+  "research": [
+   "Go to the primary sources",
+   "Look for evidence that would prove you wrong"
+  ],
+  "data": [
+   "Check for confounders before claiming a cause",
+   "Turn the findings into decisions someone can make"
+  ],
+  "teaching": [
+   "Teach it so it sticks",
+   "Anticipate the mistakes learners actually make"
+  ],
+  "agentic": [
+   "Give each worker a clear done test",
+   "Make every handoff complete enough to survive a fresh start"
+  ]
+ },
+ "quality": {
+  "default": [
+   "Make it the best {thing} you are capable of producing",
+   "Make it good enough that the expert adopts it without edits"
+  ],
+  "game": [
+   "Make it the greatest {thing} that has ever existed, well beyond anything even the greatest human professional could achieve and produce"
+  ],
+  "video": [
+   "Make it the greatest {thing} that has ever existed, well beyond anything even the greatest human professional could achieve and produce"
+  ],
+  "app": [
+   "Make this a world-class {thing}"
+  ],
+  "web": [
+   "Make this a world-class {thing}"
+  ],
+  "code": [
+   "Deliver production-grade work"
+  ],
+  "writing": [
+   "Deliver publication-ready work"
+  ]
+ },
+ "depth": {
+  "default": [
+   "Think this through from first principles",
+   "Compare at least two genuinely different approaches before choosing"
+  ],
+  "code": [
+   "Get to the root cause, not the symptom"
+  ],
+  "research": [
+   "Separate what is known from what is guessed"
+  ],
+  "data": [
+   "Separate what is known from what is guessed"
+  ]
+ },
+ "originality": {
+  "default": [
+   "Reject your first three ideas and find a better fourth",
+   "Make it unmistakably original"
+  ]
+ },
+ "persist": {
+  "default": [
+   "If one approach fails, try another",
+   "Don't stop until the done test passes or you can show why it can't"
+  ]
+ },
+ "verify": {
+  "default": [
+   "Do a final pass as if you had never seen it",
+   "Compare the result with the original requirement line by line"
+  ],
+  "code": [
+   "Run it; don't just read it",
+   "Confirm nothing that worked before is broken now"
+  ],
+  "game": [
+   "Verify it end to end the way a real user would"
+  ],
+  "app": [
+   "Verify it end to end the way a real user would"
+  ],
+  "web": [
+   "Verify it end to end the way a real user would"
+  ],
+  "video": [
+   "Look at the rendered result, not only the code"
+  ],
+  "visual": [
+   "Open the finished file and inspect it"
+  ],
+  "data": [
+   "Recalculate every number"
+  ],
+  "research": [
+   "Check facts against their sources"
+  ],
+  "writing": [
+   "Check facts against their sources"
+  ],
+  "short": [
+   "Do a final pass as if you had never seen it"
+  ],
+  "fix": [
+   "Confirm the fix removes the cause"
+  ]
+ }
+}

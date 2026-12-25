@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "image-trinity",
+  "version": "1.0.0",
+  "description": "Write animation, natural portrait and image editing prompts with 12 styles, 8 portrait sections and 16 transformation categories."
+}

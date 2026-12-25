@@ -1,0 +1,27 @@
+{
+  "skill": "neuralese-upgrade",
+  "should_activate": [
+    "Upgrade this old skill for me.",
+    "Optimize my summarizer skill permanently.",
+    "Load my report skill with Neuralese-1 and summarize this file.",
+    "Make this prompt more ambitious.",
+    "Improve my agents before the orchestrator deploys them.",
+    "Modernize this system prompt.",
+    "Audit this plugin and make it the best it can be.",
+    "این مهارت را ارتقا بده.",
+    "این پرامپت را بهینه کن.",
+    "Check for new models and refresh the guidance."
+  ],
+  "should_not_activate": [
+    "Upgrade my Python packages.",
+    "Summarize this article.",
+    "Fix the bug in this function.",
+    "What's the weather tomorrow?",
+    "Write an email to my landlord.",
+    "Improve the lighting in this photo.",
+    "Explain what an agent is in real estate.",
+    "یک دستور پخت قرمه‌سبزی بده.",
+    "Translate this paragraph into Persian.",
+    "Upgrade me to the paid plan."
+  ]
+}

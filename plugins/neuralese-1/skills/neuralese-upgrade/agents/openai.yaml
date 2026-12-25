@@ -1,0 +1,5 @@
+interface:
+  display_name: "Neuralese Upgrade"
+  short_description: "Upgrade skills, prompts and agents, and make them more ambitious"
+policy:
+  allow_implicit_invocation: true

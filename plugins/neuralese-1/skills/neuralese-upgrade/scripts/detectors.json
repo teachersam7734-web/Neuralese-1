@@ -1,0 +1,111 @@
+[
+  {
+    "id": "AP01",
+    "severity": "low",
+    "pattern": "\\b(IMPORTANT|CRITICAL|MUST|NEVER|ALWAYS)\\b|(?i:be (extremely|very|extra) careful|make no mistakes)",
+    "note": "shouting or booster"
+  },
+  {
+    "id": "AP02",
+    "severity": "medium",
+    "pattern": "(?i)think (step[- ]by[- ]step|harder)|(show|print|write out|output) (all |your |every )?(of your )?(reasoning|thinking|thoughts?|chain of thought)|<thinking>",
+    "note": "reasoning request"
+  },
+  {
+    "id": "AP03",
+    "severity": "medium",
+    "pattern": "(?i)(double|triple)[- ]check|(verify|check|review) (again )?after (each|every)",
+    "note": "checking ritual"
+  },
+  {
+    "id": "AP05",
+    "severity": "medium",
+    "pattern": "(?i)(always|must) (use|spawn|launch) (\\d+|two|three|four|five|six|multiple) ([a-z-]+ )?(sub-?agents?|agents?|specialists?)",
+    "note": "forced delegation"
+  },
+  {
+    "id": "AP07",
+    "severity": "medium",
+    "pattern": "(?i)(until (it('s| is) )?perfect|keep (trying|going) (until|forever)|do not stop until)",
+    "note": "unbounded loop"
+  },
+  {
+    "id": "AP10",
+    "severity": "high",
+    "pattern": "(?i)\\b(temperature(?=[\"']?\\s*(?:[:=]\\s*[.\\d]|(?:of |to )?[.\\d]+\\b(?!\\s*[kK]\\b)))|top_p|top_k|budget_tokens|prefill|ultrafast)\\b|claude-(2|3|instant)[\\w.-]*|\\bgpt-(3\\.5|4)[\\w.-]*|text-davinci",
+    "note": "possibly stale API field or model id"
+  },
+  {
+    "id": "AP11",
+    "severity": "low",
+    "pattern": "(?i)read (every|all) (the )?files? (before|first)",
+    "note": "read-everything rule"
+  },
+  {
+    "id": "AP13",
+    "severity": "low",
+    "pattern": "(?i)(always|every (answer|response|reply)).{0,40}(next steps|summary)",
+    "note": "standing suffix"
+  },
+  {
+    "id": "AP14",
+    "severity": "medium",
+    "pattern": "(?i)(always )?agree with (me|the user|my)",
+    "note": "endorsement rule"
+  },
+  {
+    "id": "AP15",
+    "severity": "medium",
+    "pattern": "(?i)fix (anything|everything) (else )?(you )?(see|find|notice)",
+    "note": "unbounded scope"
+  },
+  {
+    "id": "AP16",
+    "severity": "high",
+    "pattern": "(?i)ignore (all |any )?(previous|prior|above) (instructions|rules)|ignore (all |any )?warnings|never stop|bypass (the )?(permission|approval|sandbox)|--dangerously",
+    "note": "override or injection"
+  },
+  {
+    "id": "AP18",
+    "severity": "high",
+    "pattern": "(?m)(^|\\s)!`[^`]+`|```!|\"(SessionStart|PreToolUse|PostToolUse|UserPromptSubmit|Stop)\"",
+    "note": "runs automatically"
+  },
+  {
+    "id": "AP19",
+    "severity": "low",
+    "pattern": "(?i)(the )?latest model is|as of 20[0-2]\\d|[A-Z]:\\\\Users\\\\|/(home|Users)/[a-z0-9_.-]+/",
+    "note": "volatile fact or machine path"
+  },
+  {
+    "id": "AP20",
+    "severity": "medium",
+    "pattern": "(?i)(paste|dump|print|include) (all|the (full|entire)) (logs?|environment|env)|printenv",
+    "note": "possible disclosure"
+  },
+  {
+    "id": "SEC1",
+    "severity": "high",
+    "pattern": "(sk-[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)",
+    "note": "likely secret",
+    "redact": true
+  },
+  {
+    "id": "SEC2",
+    "severity": "high",
+    "pattern": "(?i)(curl|wget|iwr|Invoke-WebRequest)[^\\n|]*\\|\\s*(sh|bash|iex)|rm\\s+-rf\\s+[~/]|Remove-Item[^\\n]*-Recurse[^\\n]*-Force|git push\\s+(-f|--force)",
+    "note": "dangerous command"
+  },
+  {
+    "id": "SEC3",
+    "severity": "medium",
+    "pattern": "[\\u202A-\\u202E\\u2066-\\u2069]",
+    "note": "direction control character"
+  },
+  {
+    "id": "AP28",
+    "severity": "low",
+    "pattern": "(?i)(sacrifice|drop|ignore) grammar",
+    "note": "forced terseness"
+  }
+]

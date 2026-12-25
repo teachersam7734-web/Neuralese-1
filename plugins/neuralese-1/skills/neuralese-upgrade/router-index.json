@@ -1,0 +1,234 @@
+{
+  "files": [
+    {
+      "path": "SKILL.md",
+      "says": "Entry point, rules and routing",
+      "when": "Always first"
+    },
+    {
+      "path": "ROUTER.md",
+      "says": "This index",
+      "when": "Finding a file"
+    },
+    {
+      "path": "router-index.json",
+      "says": "Source data for the router",
+      "when": "Editing the router"
+    },
+    {
+      "path": "pipelines/upgrade-skill.md",
+      "says": "Seven-step upgrade of a skill or plugin",
+      "when": "Target is a skill or plugin"
+    },
+    {
+      "path": "pipelines/upgrade-prompt.md",
+      "says": "Upgrade of prompts and instructions",
+      "when": "Target is a prompt"
+    },
+    {
+      "path": "pipelines/upgrade-agent.md",
+      "says": "Upgrade of agent files, teams and runtime briefs",
+      "when": "Target is an agent, or before dispatching workers"
+    },
+    {
+      "path": "pipelines/refresh-models.md",
+      "says": "Update the model notes",
+      "when": "New model, or notes over 30 days old"
+    },
+    {
+      "path": "pipelines/final-review.md",
+      "says": "Independent review gate",
+      "when": "Before delivering"
+    },
+    {
+      "path": "references/ambition.md",
+      "says": "How to make work more ambitious safely; levels 0 to 3",
+      "when": "Rewriting anything"
+    },
+    {
+      "path": "references/Ambitious Glossary.md",
+      "says": "300 English and 15 Persian ambition phrases",
+      "when": "Choosing wording; read by ambitious.py"
+    },
+    {
+      "path": "references/lens-prompt.md",
+      "says": "12-point prompt scorecard",
+      "when": "Diagnosing prompts"
+    },
+    {
+      "path": "references/lens-agent.md",
+      "says": "Agent, brief and team lens",
+      "when": "Diagnosing agents"
+    },
+    {
+      "path": "references/anti-patterns.md",
+      "says": "29 outdated or harmful patterns with exceptions",
+      "when": "Diagnosing any target"
+    },
+    {
+      "path": "references/what-old-skills-lack.md",
+      "says": "What to add",
+      "when": "Diagnosing any target"
+    },
+    {
+      "path": "references/evaluation.md",
+      "says": "Proving the upgrade is better",
+      "when": "Testing"
+    },
+    {
+      "path": "references/security-intake.md",
+      "says": "Safety checks for untrusted packages",
+      "when": "Target has scripts, hooks or unknown origin"
+    },
+    {
+      "path": "references/platforms.md",
+      "says": "Format limits and host differences",
+      "when": "Packaging or host questions"
+    },
+    {
+      "path": "references/bilingual.md",
+      "says": "Persian and mixed-language handling",
+      "when": "Persian or mixed text"
+    },
+    {
+      "path": "references/batch-and-resume.md",
+      "says": "Whole libraries, resuming, rollback",
+      "when": "Many targets or long jobs"
+    },
+    {
+      "path": "references/sources.md",
+      "says": "Research sources",
+      "when": "Checking a claim"
+    },
+    {
+      "path": "latest-models/_registry.json",
+      "says": "Active, omitted and excluded models",
+      "when": "Every upgrade (date check)"
+    },
+    {
+      "path": "latest-models/claude-opus-5-6.md",
+      "says": "Claude Opus 5.6 notes",
+      "when": "That model is in use"
+    },
+    {
+      "path": "latest-models/claude-sonnet-5-6.md",
+      "says": "Claude Sonnet 5.6 notes",
+      "when": "That model is in use"
+    },
+    {
+      "path": "latest-models/gpt-6-3-astra.md",
+      "says": "GPT-6.3 Astra notes",
+      "when": "That model is in use"
+    },
+    {
+      "path": "scripts/intake.py",
+      "says": "Safe copy and inventory",
+      "when": "Upgrade step 1"
+    },
+    {
+      "path": "scripts/scan.py",
+      "says": "Pattern and risk flags",
+      "when": "Upgrade step 4"
+    },
+    {
+      "path": "scripts/detectors.json",
+      "says": "Patterns used by scan.py",
+      "when": "Tuning detection"
+    },
+    {
+      "path": "scripts/protect.py",
+      "says": "Protected-line extract and check",
+      "when": "Steps 3 and 6"
+    },
+    {
+      "path": "scripts/validate.py",
+      "says": "Structure, links, router and registry checks",
+      "when": "Step 6"
+    },
+    {
+      "path": "scripts/ambitious.py",
+      "says": "Adds a fitted quality bar to a prompt",
+      "when": "Making a prompt more ambitious"
+    },
+    {
+      "path": "scripts/models.py",
+      "says": "3 to 6 profile rotation",
+      "when": "Refresh"
+    },
+    {
+      "path": "scripts/package.py",
+      "says": "Build and verify a ZIP",
+      "when": "Delivery"
+    },
+    {
+      "path": "scripts/build_router.py",
+      "says": "Regenerate ROUTER.md",
+      "when": "After adding files"
+    },
+    {
+      "path": "scripts/selftest.py",
+      "says": "Seeded tests of the scripts",
+      "when": "After changing a script"
+    },
+    {
+      "path": "assets/templates/upgrade-report.md",
+      "says": "Report template",
+      "when": "Delivery"
+    },
+    {
+      "path": "assets/templates/model-profile.md",
+      "says": "Model profile template",
+      "when": "Refresh"
+    },
+    {
+      "path": "assets/templates/agent-brief.md",
+      "says": "Worker brief template",
+      "when": "Dispatching agents"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "says": "OpenAI host metadata",
+      "when": "OpenAI packaging"
+    },
+    {
+      "path": "scripts/picks.json",
+      "says": "Hand-checked phrase pools for automatic picks",
+      "when": "Tuning ambitious.py"
+    },
+    {
+      "path": "scripts/paths.py",
+      "says": "File and link guards",
+      "when": "Reviewing local helpers"
+    },
+    {
+      "path": "scripts/compare.py",
+      "says": "Compare files and capabilities",
+      "when": "Before release"
+    },
+    {
+      "path": "frameworks/control-selection.md",
+      "says": "Choose enforcement",
+      "when": "Consequential actions"
+    },
+    {
+      "path": "frameworks/intent-contract.md",
+      "says": "Identify intent",
+      "when": "Ambiguous requirements"
+    },
+    {
+      "path": "frameworks/upgrade-scorecard.md",
+      "says": "Score and select depth",
+      "when": "Before and after the rewrite"
+    },
+    {
+      "path": "references/protected-contracts.md",
+      "says": "Protect requirements",
+      "when": "Building a contract"
+    },
+    {
+      "path": "pipelines/upgrade-live.md",
+      "says": "Session-only upgrade",
+      "when": "Applying an old skill once"
+    }
+  ]
+}
